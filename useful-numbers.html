@@ -3,20 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Useful numbers · Manton and Cleatham Parish Website</title>
+<title>Help and useful numbers · Manton and Cleatham Parish Website</title>
 <meta name="description" content="Weather, local news, planning, buses and roads for Manton and Cleatham, North Lincolnshire.">
-<link rel="stylesheet" href="style.css?v=20261221e">
+<link rel="stylesheet" href="style.css?v=20261221h">
 </head>
 <body>
 <div class="wrap">
 <header>
 <div class="topbar"><span id="dateline"></span><button id="bigger" aria-pressed="false">Make text bigger</button></div>
 <p class="eyebrow">North Lincolnshire</p>
-<h1>Useful numbers</h1>
+<h1>Help and useful numbers</h1>
 </header>
-<nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html">About the parish</a><a href="useful-numbers.html" aria-current="page">Useful numbers</a></nav>
+<nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html">About the parish</a><a href="walks.html">Walks</a><a href="useful-numbers.html" aria-current="page">Help</a></nav>
 <figure class="bannerfig"><img class="banner today" id="banner" src="banner-winter.webp?v=20261221e" alt="Illustration of the parish: fields, a tractor at work, rooks overhead, and the church spire and village in the distance under a low sun"></figure>
-<main><section id="useful-numbers"><h2>Useful numbers</h2>
+<main><div class="subtabs" role="tablist" aria-label="Help sections">
+<button role="tab" aria-selected="true" data-subtab="numbers">Numbers</button>
+<button role="tab" aria-selected="false" data-subtab="report">Report a problem</button>
+<button role="tab" aria-selected="false" data-subtab="bins">Bin collections</button></div>
+<section id="useful-numbers" data-subpanel="numbers"><h2>Useful numbers</h2>
 <ul class="numbers">
 <li><span>Emergency: police, fire, ambulance</span><a href="tel:999" aria-label="Ring Emergency: police, fire, ambulance on 999">999</a></li>
 <li><span>Police, not an emergency</span><a href="tel:101" aria-label="Ring Police, not an emergency on 101">101</a></li>
@@ -27,12 +31,40 @@
 <li><span>Power cut</span><a href="tel:105" aria-label="Ring Power cut on 105">105</a></li>
 <li><span>Anglian Water emergencies</span><a href="tel:03457145145" aria-label="Ring Anglian Water emergencies on 03457 145 145">03457 145 145</a></li>
 </ul>
-<p>Tap a number to ring it. Council and Connect2 numbers checked 21 December 2026.</p></section></main>
+<p>Tap a number to ring it. Council and Connect2 numbers checked 21 December 2026.</p></section><section data-subpanel="report" hidden><h2>Report a problem</h2>
+<article class="card"><h3>Roads, paths and street lights</h3>
+<p>Potholes, cracked or broken road and path surfaces, blocked drains and flooding on the road: report them to North Lincolnshire Council. You will need an accurate location and a short description. For a street light, give the road and the number on the post if you can see it. In an emergency, ring 999.</p>
+<p><a href="https://www.northlincs.gov.uk/roads-paths-and-transport/road-and-path-maintenance/road-and-path-surface-problems/reporting-a-concern/">Report a road or path concern</a> · Council: <a href="tel:01724297000">01724 297000</a></p></article>
+<article class="card"><h3>Fly-tipping</h3>
+<p>Give the location, what has been dumped, and any vehicle or people you saw. Do not touch the waste.</p>
+<p><a href="https://public.northlincs.gov.uk/s/flow/NL_form_Fly_tipping_report">Report fly-tipping to North Lincolnshire Council</a></p></article>
+<article class="card"><h3>Footpaths and bridleways</h3>
+<p>Blocked path, broken stile, damaged bridge or missing sign: give the route number from the <a href="about.html#footpaths">footpaths map</a> if you know it, and where the problem is.</p>
+<p><a href="https://www.northlincs.gov.uk/planning-and-environment/definitive-map/">North Lincolnshire Council Definitive Map and rights of way</a> · Council: <a href="tel:01724297000">01724 297000</a></p></article>
+<article class="card"><h3>Missed bin</h3>
+<p>Check your collection date first. Bins should be out by 7am.</p>
+<p><a href="https://www.northlincs.gov.uk/bins-waste-and-recycling/waste-and-recycling-bins-and-boxes/">Report a missed bin collection</a></p>
+<p class="source">Links checked 21 December 2026.</p></article></section>
+<section data-subpanel="bins" hidden><h2>Bin collections</h2>
+<article class="card"><h3>Christmas and New Year 2026</h3>
+<div id="bin-list"><p>Loading collection dates…</p></div>
+<p>Rounds differ by address in this parish, and Christmas week collections are brought forward. Manton village is normally a Thursday round. Parts of Cleatham are normally Friday. Always check your own address before putting bins out.</p>
+<p><a href="https://www.northlincs.gov.uk/bins-waste-and-recycling/bin-and-box-collection-dates/">Check your address on North Lincolnshire Council bin collection dates</a></p></article>
+<article class="card"><h3>The usual pattern</h3>
+<ul>
+<li><strong>General waste:</strong> every two weeks.</li>
+<li><strong>Recycling, plastic, cardboard and cans:</strong> every two weeks, on the alternate week.</li>
+<li><strong>Brown garden waste:</strong> weekly, on the same day as the other bin.</li>
+</ul>
+<p>Put bins out by 7am at the edge of your property and take them in when empty. Bank holiday weeks can move your day.</p>
+<p class="source">Source checked 21 December 2026: North Lincolnshire Council bin collection dates for Manton and Cleatham addresses. Dates above are the village rounds; your address may differ.</p></article></section>
+</main>
 <footer>
 <p>This is a community page for Manton parish, including Cleatham. It is not North Lincolnshire Council's website. Items are summarised from the sources linked, with the date checked. Check the source before acting on a deadline. The weather forecast comes from the Met Office.</p>
 <p>No personal phone numbers, emails or home addresses appear here. Spotted an error? Please raise it at the next parish meeting.</p>
 </footer>
 </div>
-<script src="site.js?v=20261221e"></script>
+<script src="site.js?v=20261221h"></script>
+<script src="subtabs.js?v=20261221h"></script>
 </body>
 </html>
