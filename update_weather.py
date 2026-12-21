@@ -22,16 +22,33 @@ def season_banner(month):
     return "banner-winter.webp", "winter"
 
 HEAVY_RAIN_CODES = {13, 14, 15}
+FOG_CODES = {5, 6}
+SUN_CODES = {0, 1}
+CLOUD_CODES = {7, 8}
 
-def pick_banner(now, codes, rain_mm=0, rain_chance=0, min_temp=99):
-    """Weather overrides season, in priority order: snow, rain, frost, seasonal."""
+def pick_banner(now, codes, rain_mm=0, rain_chance=0, min_temp=99, gust_ms=0, visibility_m=None):
+    """Season base, weather overrides, most notable wins:
+    snow > fog > rain > frost > wind > sun > cloud > seasonal.
+    Wind+rain: rain, unless gusts are extreme (>=20 m/s), then wind.
+    Snow+wind: snow."""
     banner, season = season_banner(now.month)
     if any(c in SNOW_CODES for c in codes):
         return "banner-snow.webp", season
-    if any(c in HEAVY_RAIN_CODES for c in codes) or (rain_chance >= 70 and rain_mm >= 2):
+    if any(c in FOG_CODES for c in codes) or (visibility_m is not None and visibility_m < 1000):
+        return "banner-fog.webp", season
+    raining = any(c in HEAVY_RAIN_CODES for c in codes) or (rain_chance >= 70 and rain_mm >= 2)
+    if raining and gust_ms >= 20:
+        return "banner-wind.webp", season
+    if raining:
         return "banner-rain.webp", season
     if min_temp <= 0 and rain_mm < 1:
         return "banner-frost.webp", season
+    if gust_ms >= 15:
+        return "banner-wind.webp", season
+    if any(c in SUN_CODES for c in codes):
+        return "banner-sun.webp", season
+    if any(c in CLOUD_CODES for c in codes):
+        return "banner-cloud.webp", season
     return banner, season
 
 def sun_times(d):
@@ -98,7 +115,9 @@ def main():
     codes_today = [current.get("significantWeatherCode")] + [daily[0].get("daySignificantWeatherCode"), daily[0].get("nightSignificantWeatherCode")]
     banner, season = pick_banner(now, [c for c in codes_today if c is not None],
         rain_mm=rain_today, rain_chance=daily[0].get("dayProbabilityOfRain") or 0,
-        min_temp=daily[0]["nightMinScreenTemperature"])
+        min_temp=daily[0]["nightMinScreenTemperature"],
+        gust_ms=max(daily[0].get("midday10MWindGust") or 0, daily[0].get("midnight10MWindGust") or 0, current.get("windGustSpeed10m") or 0),
+        visibility_m=current.get("visibility"))
     sunrise, sunset = sun_times(today)
     daylight = sunset - sunrise
     notes = []
