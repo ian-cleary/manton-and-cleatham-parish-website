@@ -191,3 +191,16 @@ footer p{margin:.45rem 0;max-width:47em}
 .route-label{display:inline-block;transform:translate(-50%,-130%);background:rgba(255,252,242,.94);border:1.5px solid #46543a;border-radius:999px;padding:.05rem .38rem;font-size:.72rem;font-weight:700;color:#26332a;white-space:nowrap}
 .map-fallback-note{padding:1rem}
 .staticmap{margin-top:1rem}.staticmap summary{cursor:pointer;font-weight:600}
+
+/* Sub-tabs within a main page */
+.subtabs{display:flex;flex-wrap:wrap;gap:1.4rem;margin:1.4rem 0 .2rem;border-bottom:1px solid var(--line)}
+.subtabs button{font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid transparent;padding:.55em .05em;margin-bottom:-1px;min-height:44px}
+.subtabs button[aria-selected="true"]{color:var(--green-deep);border-bottom-color:var(--ochre);font-weight:700}
+.factgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0}
+.fact{border-top:1px solid var(--line);padding:.7rem .2rem}
+.fact .k{display:block;font-size:.68rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
+.fact .v{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:600;color:var(--green-deep);margin:.15rem 0}
+.fact span:last-child{color:var(--muted);font-size:.9rem}
+@media(max-width:640px){.factgrid{grid-template-columns:repeat(2,1fr)}}
+.walkmap{height:460px;width:100%;border:1px solid var(--line);background:#eef2e8;z-index:0;margin:1rem 0}
+@media(max-width:640px){.walkmap{height:360px}}
