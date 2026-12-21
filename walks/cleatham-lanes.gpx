@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Manton and Cleatham Parish Website" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Cleatham Lanes circular walk, Manton and Cleatham</name><desc>Footpath 246, Kirton Road and Cleatham Road, then footpath 245. Route from North Lincolnshire Council open rights of way data (OGL v3.0) and OpenStreetMap road geometry (ODbL). Check the Definitive Map and conditions on the ground.</desc></metadata>
+<trk><name>Cleatham Lanes</name><trkseg>
+<trkpt lat="53.497940" lon="-0.599460"></trkpt>
+<trkpt lat="53.497830" lon="-0.599500"></trkpt>
+<trkpt lat="53.497810" lon="-0.599510"></trkpt>
+<trkpt lat="53.497800" lon="-0.599510"></trkpt>
+<trkpt lat="53.497790" lon="-0.599520"></trkpt>
+<trkpt lat="53.497760" lon="-0.599530"></trkpt>
+<trkpt lat="53.497730" lon="-0.599540"></trkpt>
+<trkpt lat="53.496760" lon="-0.599880"></trkpt>
+<trkpt lat="53.495610" lon="-0.600440"></trkpt>
+<trkpt lat="53.495717" lon="-0.600517"></trkpt>
+<trkpt lat="53.496739" lon="-0.600963"></trkpt>
+<trkpt lat="53.496879" lon="-0.601024"></trkpt>
+<trkpt lat="53.498017" lon="-0.601549"></trkpt>
+<trkpt lat="53.498165" lon="-0.601167"></trkpt>
+<trkpt lat="53.498261" lon="-0.600890"></trkpt>
+<trkpt lat="53.498272" lon="-0.600748"></trkpt>
+<trkpt lat="53.498053" lon="-0.599596"></trkpt>
+<trkpt lat="53.498000" lon="-0.599320"></trkpt>
+<trkpt lat="53.497870" lon="-0.598635"></trkpt>
+<trkpt lat="53.497959" lon="-0.597512"></trkpt>
+<trkpt lat="53.497975" lon="-0.597415"></trkpt>
+<trkpt lat="53.498004" lon="-0.597237"></trkpt>
+<trkpt lat="53.499092" lon="-0.597048"></trkpt>
+<trkpt lat="53.499414" lon="-0.596841"></trkpt>
+<trkpt lat="53.499530" lon="-0.596780"></trkpt>
+<trkpt lat="53.499280" lon="-0.598530"></trkpt>
+<trkpt lat="53.499210" lon="-0.598920"></trkpt>
+<trkpt lat="53.499150" lon="-0.599370"></trkpt>
+<trkpt lat="53.499160" lon="-0.599850"></trkpt>
+<trkpt lat="53.498272" lon="-0.600748"></trkpt>
+<trkpt lat="53.498053" lon="-0.599596"></trkpt>
+<trkpt lat="53.498000" lon="-0.599320"></trkpt>
+<trkpt lat="53.497940" lon="-0.599460"></trkpt>
+</trkseg></trk>
+</gpx>
