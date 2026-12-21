@@ -204,3 +204,32 @@ footer p{margin:.45rem 0;max-width:47em}
 @media(max-width:640px){.factgrid{grid-template-columns:repeat(2,1fr)}}
 .walkmap{height:460px;width:100%;border:1px solid var(--line);background:#eef2e8;z-index:0;margin:1rem 0}
 @media(max-width:640px){.walkmap{height:360px}}
+
+/* Usability audit 21 Dec 2026: contrast, tap targets, focus, phone weather */
+:root{--muted:#5f604e;--ochre:#7d6234}
+body{line-height:1.6}
+main p,main li{max-width:72ch}
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{position:static;width:auto;height:auto;display:inline-block;padding:.7rem 1rem;background:var(--green-deep);color:#fff;font-weight:700}
+button{min-height:44px;font-size:.86rem}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--green-deep);outline-offset:3px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-size:.94rem;padding:.45em .85em}
+.tabs button,.subtabs button{min-height:48px;font-size:.92rem;padding:.65em .35em}
+.headlines a{text-decoration:underline;text-underline-offset:3px}
+.numbers a{display:inline-flex;align-items:center;min-height:48px;padding:.35rem .2rem}
+.stat .v{white-space:normal;overflow-wrap:anywhere}
+main a[href^="https://"]::after{content:" ↗";font-size:.85em}
+.leaflet-bar a{width:40px!important;height:40px!important;line-height:40px!important;font-size:20px!important}
+.rowmap-fullscreen{width:40px;height:40px}
+section[id],main[id]{scroll-margin-top:5rem}
+@media(max-width:560px){
+  nav{gap:.3rem}
+  nav a{font-size:.9rem;padding:.45em .7em}
+  .frow{grid-template-columns:5.2rem 1fr auto;grid-template-areas:"day summary temp" "day rain temp";row-gap:.1rem}
+  .frow .fday{grid-area:day}.frow .fsummary{grid-area:summary}.frow .ftemp{grid-area:temp;min-width:4.6rem}
+  .frow .frain{display:block;grid-area:rain;text-align:left;font-size:.88rem}
+  .weather-updated{white-space:normal}
+  .rowtable th,.rowtable td{padding:.65rem .55rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{nav,.bannerfig,#bigger,.skip-link{display:none!important}body{background:#fff}.wrap{max-width:none}main p,main li{max-width:none}a{color:#000}}
