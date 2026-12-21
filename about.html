@@ -6,7 +6,7 @@
 <title>About the parish · Manton and Cleatham Parish Website</title>
 <meta name="description" content="Weather, local news, planning, buses and roads for Manton and Cleatham, North Lincolnshire.">
 <link rel="stylesheet" href="style.css?v=20261221j">
-<link rel="stylesheet" href="leaflet/leaflet.css?v=20261221j">
+<link rel="stylesheet" href="leaflet/leaflet.css?v=20261221k">
 </head>
 <body>
 <div class="wrap">
@@ -15,7 +15,7 @@
 <p class="eyebrow">North Lincolnshire</p>
 <h1>About the parish</h1>
 </header>
-<nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html" aria-current="page">About the parish</a><a href="walks.html">Walks</a><a href="useful-numbers.html">Help</a></nav>
+<nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html" aria-current="page">About the parish</a><a href="useful-numbers.html">Help</a></nav>
 <figure class="bannerfig"><img class="banner today" id="banner" src="banner-winter.webp?v=20261221e" alt="Illustration of the parish: fields, a tractor at work, rooks overhead, and the church spire and village in the distance under a low sun"></figure>
 <main><div class="subtabs" role="tablist" aria-label="About sections">
 <button role="tab" aria-selected="true" data-subtab="facts">Parish facts</button>
@@ -80,13 +80,31 @@
 <p>Please keep to the line of the path, shut gates, keep dogs under close control near livestock and take litter home. Report a blocked path, broken stile or missing sign to North Lincolnshire Council through its definitive map page.</p>
 <p class="source">Sources checked 21 December 2026: <a href="https://www.northlincs.gov.uk/planning-and-environment/definitive-map/">North Lincolnshire Council, Definitive Map</a>; <a href="https://www.rowmaps.com/jsons/NI/">North Lincolnshire rights of way open data</a> (data dated 30 April 2026, Open Government Licence v3.0; contains OS data © Crown copyright and database right 2026); <a href="rights-of-way.geojson">download the parish routes as GeoJSON</a>. The council's Definitive Map and Statement are the legal record. This page and map are for general information and do not replace them.</p>
 </article></section>
-<section data-subpanel="walks" hidden><h2>Walks</h2><article class="card">
-<h3>Three circular walks</h3>
-<p><strong>Manton North Fields</strong>, 1.5 miles, about 35 minutes, no road walking.<br>
-<strong>Manton to Cleatham</strong>, 4.0 miles, about 1 hour 25 minutes.<br>
-<strong>Cleatham Lanes</strong>, 0.9 miles, about 20 minutes.</p>
-<p>Each walk has a map and a GPX file to download on the <a href="walks.html">Walks page</a>.</p>
+<section data-subpanel="walks" hidden><h2>Walks</h2>
+<p>Three circular walks on parish footpaths and bridleways, with short road sections where stated. Distances are from the route lines. Times allow a steady pace, without stops. Fields can be muddy after rain. Please keep to the line of the path, shut gates and keep dogs under close control near livestock.</p>
+
+<section><h2>Manton North Fields</h2><article class="card">
+<p><strong>1.5 miles (2.5 km), about 35 minutes. No road walking.</strong></p>
+<p>Start in Manton where bridleway 241 leaves the village to the north. Follow bridleway 241 north across the fields, turn west on footpath 249, then south-east on footpath 210 back towards Manton. A short stretch of bridleway 241 brings you back to the start.</p>
+<div class="walkmap" data-walk="walks/manton-north-fields.geojson" aria-label="Map of the Manton North Fields circular walk"></div>
+<p><a href="walks/manton-north-fields.gpx" download>Download GPX: Manton North Fields</a></p>
 </article></section>
+
+<section><h2>Manton to Cleatham</h2><article class="card">
+<p><strong>4.0 miles (6.4 km), about 1 hour 25 minutes.</strong></p>
+<p>Start in Manton and follow bridleway 305 west towards Cleatham and the B1400. Cross to footpath 243 and follow it south-east to Kirton Road. Walk east along Kirton Road, then take footpath 244 east and footpath 245 to the lane. Follow the lane north back into Manton. Road sections: Kirton Road and the lane north to Manton. Take care where there is no pavement.</p>
+<div class="walkmap" data-walk="walks/manton-to-cleatham.geojson" aria-label="Map of the Manton to Cleatham circular walk"></div>
+<p><a href="walks/manton-to-cleatham.gpx" download>Download GPX: Manton to Cleatham</a></p>
+</article></section>
+
+<section><h2>Cleatham Lanes</h2><article class="card">
+<p><strong>0.9 miles (1.5 km), about 20 minutes.</strong></p>
+<p>A short loop south of Cleatham. Follow footpath 246 south to Kirton Road, walk east along Kirton Road and north up Cleatham Road, then west on footpath 245 to rejoin footpath 246. Road sections: Kirton Road and Cleatham Road.</p>
+<div class="walkmap" data-walk="walks/cleatham-lanes.geojson" aria-label="Map of the Cleatham Lanes circular walk"></div>
+<p><a href="walks/cleatham-lanes.gpx" download>Download GPX: Cleatham Lanes</a></p>
+<p class="source">Routes built 21 December 2026 from North Lincolnshire Council open rights of way data, Open Government Licence v3.0, contains OS data © Crown copyright and database right 2026, with road sections from OpenStreetMap, © OpenStreetMap contributors. The council Definitive Map and Statement are the legal record. Check conditions on the ground and take a map: OS Explorer 281, Ancholme Valley.</p>
+</article></section>
+</section>
 </main>
 <footer>
 <p>This is a community page for Manton parish, including Cleatham. It is not North Lincolnshire Council's website. Items are summarised from the sources linked, with the date checked. Check the source before acting on a deadline. The weather forecast comes from the Met Office.</p>
@@ -94,8 +112,9 @@
 </footer>
 </div>
 <script src="site.js?v=20261221h"></script>
-<script src="leaflet/leaflet.js?v=20261221j"></script>
-<script src="rights-of-way-map.js?v=20261221j"></script>
-<script src="subtabs.js?v=20261221j"></script>
+<script src="leaflet/leaflet.js?v=20261221k"></script>
+<script src="rights-of-way-map.js?v=20261221k"></script>
+<script src="walks-map.js?v=20261221k"></script>
+<script src="subtabs.js?v=20261221k"></script>
 </body>
 </html>
