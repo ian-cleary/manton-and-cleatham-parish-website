@@ -20,15 +20,23 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
     const today=w.days[0];
     const rain=today.rainMm>0?`, about ${today.rainMm} mm of rain still to come`:(today.rainChance>=60?', rain likely':', little or no rain');
     const updated=new Date(w.asOf).toLocaleString('en-GB',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Europe/London'});
+    const dayLabel=(d,i)=>i===0?'Today':new Date(d.date+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+    const rainText=d=>d.rainMm>0?`Rain ${d.rainMm} mm`:(d.rainChance>=30?`Rain chance ${d.rainChance}%`:'Mostly dry');
     weatherEl.innerHTML=`
-      <p class="weather-now">Manton weather now</p>
-      <p><span class="temp">${w.currentTemp}°C</span> ${esc(w.currentSummary)}</p>
-      <p>Today: ${today.minTemp}°C to ${today.maxTemp}°C${rain}.</p>
-      <p>Wind ${w.currentWindMph} mph from the ${esc(w.currentWindDirection)}.</p>
-      <p>Sunrise ${w.sunrise} · Sunset ${w.sunset}<br>${esc(w.daylight)}</p>
-      <h3>Outdoors today</h3><ul>${w.farmingNotes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
-      <h3>The next few days</h3><div class="days${weatherEl.dataset.compact?' compact':''}">${w.days.map((d,i)=>`<div class="day"><h4>${i===0?'Today':esc(d.label)}</h4><p>${esc(d.summary)}<br>${d.minTemp}°C to ${d.maxTemp}°C<br>${d.rainMm>0?`Rain about ${d.rainMm} mm`:(d.rainChance>=30?`Chance of rain ${d.rainChance}%`:'Mostly dry')}<br>Wind up to ${d.maxWindMph} mph${d.minTemp<=0?'<br>Frost expected':''}</p></div>`).join('')}</div>
-      <p class="source">${esc(w.source)} forecast, updated ${updated}.</p>`;
+      <div class="weather-head"><h3>Manton weather</h3><p class="weather-updated">${esc(w.source)} forecast, updated ${updated}</p></div>
+      <div class="weather-now"><span class="temp">${w.currentTemp}°C</span>
+        <div><p class="weather-summary">${esc(w.currentSummary)}</p>
+        <p class="weather-sub">Today ${today.minTemp}°C to ${today.maxTemp}°C${rain}.</p></div></div>
+      <div class="statgrid">
+        <div class="stat"><span class="k">Wind now</span><span class="v">${w.currentWindMph} mph ${esc(w.currentWindDirection)}</span></div>
+        <div class="stat"><span class="k">Sunrise</span><span class="v">${w.sunrise}</span></div>
+        <div class="stat"><span class="k">Sunset</span><span class="v">${w.sunset}</span></div>
+        <div class="stat"><span class="k">Daylight</span><span class="v">${esc(w.daylight.replace(' of daylight',''))}</span></div>
+      </div>
+      ${w.farmingNotes.length?`<div class="outdoors"><h4>Outdoors today</h4><ul>${w.farmingNotes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:''}
+      <div class="forecast"><h4>The next few days</h4>
+      ${w.days.map((d,i)=>`<div class="frow${i===0?' today-row':''}"><span class="fday">${dayLabel(d,i)}</span><span class="fsummary">${esc(d.summary)}${d.minTemp<=0?', frost':''}</span><span class="frain">${rainText(d)} · wind ${d.maxWindMph} mph</span><span class="ftemp"><span class="lo">${d.minTemp}°</span> to ${d.maxTemp}°</span></div>`).join('')}
+      </div>`;
   } else if(weatherEl) {
     weatherEl.innerHTML='<p>No forecast is available just now.</p>';
   }
