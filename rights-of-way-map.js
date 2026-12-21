@@ -7,7 +7,7 @@
     'Restricted byway': { color: '#b87912', dashArray: '14 8' }
   };
   var map = L.map(el, { scrollWheelZoom: true, touchZoom: true, doubleClickZoom: true, attributionControl: true });
-  map.attributionControl.setPrefix(false);
+  map.attributionControl.setPrefix(false); window.__rowmap=map;
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>'
