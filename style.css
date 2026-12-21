@@ -9,50 +9,50 @@
   --shadow:0 1px 2px rgba(66,54,18,.05),0 12px 32px -16px rgba(66,54,18,.22);
   --radius:16px;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
-  --sans:"Atkinson Hyperlegible",Verdana,Geneva,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html{font-size:15.5px;scroll-behavior:smooth}
 html.bigger{font-size:19px}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);
-  line-height:1.62;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:#1d4e89;text-underline-offset:2px}
 a:hover{color:var(--brick)}
 .wrap{max-width:980px;margin:0 auto;padding:0 1.5rem 3.5rem}
 
 /* Header */
-header{padding:2rem 0 .75rem;text-align:left}
-header.compact{padding:1.4rem 0 .5rem}
+header{padding:1.4rem 0 .5rem;text-align:left}
+header.compact{padding:1.1rem 0 .35rem}
 .eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--ochre);
   font-size:.7rem;font-weight:800;margin:0 0 .45rem}
 .eyebrow::after{content:"";display:block;width:2.6rem;height:3px;background:var(--ochre);
   border-radius:2px;margin-top:.55rem}
-h1{font-family:var(--serif);font-weight:600;font-size:2.15rem;line-height:1.08;
+h1{font-family:var(--serif);font-weight:600;font-size:1.9rem;line-height:1.08;
   margin:0;letter-spacing:.005em;color:var(--green-deep)}
-header.compact h1{font-size:1.85rem}
+header.compact h1{font-size:1.65rem}
 .standfirst{font-size:1.02rem;color:var(--muted);margin:.55rem 0 0;max-width:44em}
 .headrow{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin:1rem 0 0}
 #dateline{color:var(--muted);font-size:.92rem;letter-spacing:.01em}
-button{font:inherit;font-weight:700;background:var(--green);color:#fff;border:0;
-  border-radius:999px;padding:.52em 1.2em;cursor:pointer;min-height:44px;
+button{font:inherit;font-weight:600;font-size:.9rem;background:var(--green);color:#fff;border:0;
+  border-radius:999px;padding:.38em 1em;cursor:pointer;min-height:38px;
   box-shadow:var(--shadow);transition:background .15s,transform .15s}
 button:hover{background:var(--green-deep)}
 button:active{transform:translateY(1px)}
 button:focus-visible,a:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
 
 /* Nav */
-nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:.45rem;
-  padding:.75rem 0;margin-top:.6rem;background:color-mix(in srgb,var(--cream) 92%,transparent);
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:nowrap;gap:.25rem;
+  padding:.5rem 0;overflow-x:auto;scrollbar-width:none;margin-top:.6rem;background:color-mix(in srgb,var(--cream) 92%,transparent);
   backdrop-filter:blur(6px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 nav a{background:transparent;border:1px solid transparent;border-radius:999px;
-  padding:.44em 1em;text-decoration:none;color:var(--ink);font-weight:700;
-  font-size:.94rem;transition:background .15s,border-color .15s,color .15s}
+  padding:.34em .78em;text-decoration:none;color:var(--ink);font-weight:600;
+  font-size:.88rem;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
 nav a:hover{background:var(--paper);border-color:var(--line);color:var(--green-deep)}
 nav a[aria-current="page"]{background:var(--green);color:#fff;border-color:var(--green);
   box-shadow:var(--shadow)}
 
 /* Banner */
-.bannerfig{margin:1.25rem 0 0}
+.bannerfig{margin:.9rem 0 0}
 .banner{width:100%;height:auto;display:block;border-radius:var(--radius);
   border:1px solid var(--line);box-shadow:var(--shadow)}
 .banner.today{max-height:22vh;object-fit:cover;object-position:center 62%}
@@ -60,13 +60,13 @@ nav a[aria-current="page"]{background:var(--green);color:#fff;border-color:var(-
   font-size:1.02rem;margin:.8rem 0 0}
 
 /* Sections and cards */
-main section{margin-top:2.25rem}
-h2{font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1.15;
+main section{margin-top:1.6rem}
+h2{font-family:var(--serif);font-weight:600;font-size:1.35rem;line-height:1.15;
   margin:0 0 .6rem;color:var(--green-deep);padding-bottom:.5rem;
   border-bottom:1px solid var(--line);position:relative}
 h2::after{content:"";position:absolute;left:0;bottom:-1px;width:3.2rem;height:3px;
   background:var(--ochre);border-radius:2px}
-h3{font-family:var(--serif);font-weight:600;font-size:1.28rem;line-height:1.25;
+h3{font-family:var(--serif);font-weight:600;font-size:1.15rem;line-height:1.25;
   margin:0 0 .55rem;color:var(--green-deep)}
 h4{font-size:.98rem;margin:1.15rem 0 .35rem;color:var(--green-deep);
   letter-spacing:.01em}
@@ -75,7 +75,7 @@ ul{margin:.55rem 0;padding-left:1.25rem}
 li{margin:.32rem 0}
 li::marker{color:var(--ochre)}
 .card{background:var(--paper);border:1px solid var(--line-soft);border-radius:var(--radius);
-  box-shadow:var(--shadow);padding:1.5rem 1.65rem;margin:1.1rem 0}
+  box-shadow:var(--shadow);padding:1.1rem 1.25rem;margin:.9rem 0}
 .cardtitle{margin-top:0}
 .pill{display:inline-block;background:var(--sage);color:var(--green-deep);font-weight:800;
   border-radius:999px;padding:.2em .9em;font-size:.76rem;letter-spacing:.06em;
@@ -88,7 +88,7 @@ dt{font-weight:800;margin-top:1.05rem;color:var(--green-deep)}
 dd{margin:.15rem 0 0}
 
 /* Today layout */
-.today-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:1.15rem;align-items:start;margin-top:1.15rem}
+.today-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:1rem;align-items:start;margin-top:1rem}
 .today-grid .card{margin:0}
 .today-side{display:grid;gap:1.15rem}
 .headlines{list-style:none;padding:0;margin:.25rem 0 .8rem}
@@ -102,9 +102,9 @@ dd{margin:.15rem 0 0}
 .weather-head h3{margin:0}
 .weather-updated{color:var(--muted);font-size:.84rem;margin:0;white-space:nowrap}
 .weather-now{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin:1rem 0 .25rem}
-.temp{font-family:var(--serif);font-size:3.4rem;font-weight:600;line-height:1;
+.temp{font-family:var(--serif);font-size:2.6rem;font-weight:600;line-height:1;
   color:var(--green-deep);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.weather-summary{font-size:1.18rem;font-weight:800;margin:0;color:var(--ink)}
+.weather-summary{font-size:1.05rem;font-weight:700;margin:0;color:var(--ink)}
 .weather-sub{color:var(--muted);margin:.2rem 0 0}
 .statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1.1rem 0}
 .stat{background:var(--sage-soft);border:1px solid var(--line-soft);border-radius:12px;
@@ -120,10 +120,10 @@ dd{margin:.15rem 0 0}
 .forecast{margin-top:1.2rem}
 .forecast h4{margin:0 0 .45rem}
 .frow{display:grid;grid-template-columns:7.4rem 1fr auto auto;gap:1.1rem;align-items:baseline;
-  padding:.65rem .3rem;border-top:1px solid var(--line-soft);
+  padding:.5rem .3rem;border-top:1px solid var(--line-soft);
   font-variant-numeric:tabular-nums}
 .frow:last-child{border-bottom:1px solid var(--line-soft)}
-.frow .fday{font-weight:800;color:var(--green-deep)}
+.frow .fday{font-weight:700;white-space:nowrap;color:var(--green-deep)}
 .frow .fsummary{color:var(--ink)}
 .frow .frain{color:var(--muted);font-size:.92rem;text-align:right;white-space:nowrap}
 .frow .ftemp{font-weight:800;white-space:nowrap;text-align:right;min-width:5.4rem;color:var(--green-deep)}
@@ -152,6 +152,7 @@ footer p{margin:.45rem 0;max-width:47em}
 
 /* Small screens */
 @media (max-width:760px){
+  nav{flex-wrap:wrap;overflow-x:visible}
   .today-grid{grid-template-columns:1fr}
   .banner.today{max-height:16vh}
   .statgrid{grid-template-columns:repeat(2,1fr)}
