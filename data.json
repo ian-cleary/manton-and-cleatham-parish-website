@@ -134,8 +134,8 @@
       "deadline": null,
       "statusLabel": "Money for projects",
       "title": "Grants for community and environmental projects",
-      "summary": "North Lincolnshire Council community grants are open. Its Enhancing our Environment Fund pays up to 90% of a project, to a maximum of £15,000. Community orchards, tree planting, rainwater harvesting, composting and clean energy for community buildings can all qualify.",
-      "detail": "Groups normally put in at least 10% or £5,000, whichever is less. Check with the grants team whether a parish meeting can apply: 01724 297000 or communitygrants@northlincs.gov.uk.",
+      "summary": "North Lincolnshire Council community grants are open. Its Enhancing our Environment Fund pays up to 90% of a project, to a maximum of \u00a315,000. Community orchards, tree planting, rainwater harvesting, composting and clean energy for community buildings can all qualify.",
+      "detail": "Groups normally put in at least 10% or \u00a35,000, whichever is less. Check with the grants team whether a parish meeting can apply: 01724 297000 or communitygrants@northlincs.gov.uk.",
       "sourceName": "North Lincolnshire Council",
       "sourceUrl": "https://www.northlincs.gov.uk/community-advice-and-support/community-funding-and-grants/"
     },
@@ -230,5 +230,52 @@
       "sourceName": "Street Manager record via isitclosed.co.uk",
       "sourceUrl": "http://isitclosed.co.uk/works/bc411001wh9r6r9m-01"
     }
-  ]
+  ],
+  "bins": {
+    "checkedAt": "21 December 2026",
+    "sourceName": "North Lincolnshire Council bin collection dates",
+    "sourceUrl": "https://www.northlincs.gov.uk/bins-waste-and-recycling/bin-and-box-collection-dates/",
+    "collections": [
+      {
+        "label": "Manton village",
+        "date": "2026-12-23",
+        "bins": "General waste and brown garden waste"
+      },
+      {
+        "label": "Parts of Cleatham",
+        "date": "2026-12-24",
+        "bins": "General waste and brown garden waste"
+      },
+      {
+        "label": "Manton village",
+        "date": "2026-12-30",
+        "bins": "Recycling and brown garden waste"
+      },
+      {
+        "label": "Parts of Cleatham",
+        "date": "2026-12-31",
+        "bins": "Recycling and brown garden waste"
+      },
+      {
+        "label": "Manton village",
+        "date": "2027-01-07",
+        "bins": "General waste and brown garden waste"
+      },
+      {
+        "label": "Parts of Cleatham",
+        "date": "2027-01-08",
+        "bins": "General waste and brown garden waste"
+      },
+      {
+        "label": "Manton village",
+        "date": "2027-01-14",
+        "bins": "Recycling and brown garden waste"
+      },
+      {
+        "label": "Parts of Cleatham",
+        "date": "2027-01-15",
+        "bins": "Recycling and brown garden waste"
+      }
+    ]
+  }
 }
