@@ -7,10 +7,9 @@ Weekly job rechecks news, planning and transport items in data.json.
 ## Banners
 Event banners take precedence over weather and season on their day, if the file exists:
 banner-new-year-day (1 Jan), banner-easter (Good Friday to Easter Monday, spring used until
-the file exists), banner-st-george (23 Apr), banner-halloween (31 Oct), banner-bonfire (5 Nov,
-pending), banner-remembrance (Remembrance Sunday and 11 Nov, pending),
-banner-christmas-eve (24 Dec, pending), banner-christmas-day (25 Dec, pending),
-banner-boxing-day (26 Dec, pending), banner-new-year-eve (31 Dec, pending).
+the file exists), banner-st-george (23 Apr), banner-halloween (31 Oct), banner-bonfire (5 Nov), banner-remembrance (Remembrance Sunday and 11 Nov),
+banner-christmas-eve (24 Dec), banner-christmas-day (25 Dec),
+banner-boxing-day (26 Dec), banner-new-year-eve (31 Dec).
 Pending events fall back to weather/seasonal; dropping the named file in is enough.
 Easter Sunday and Remembrance Sunday are computed in update_weather.py.
 Seasonal: banner-spring (Mar-May), banner-summer (Jun-Aug), banner-autumn (Sep-Nov), banner-winter (Dec-Feb).
@@ -31,5 +30,5 @@ about.html lists Manton-coded routes from North Lincolnshire Council open data v
 
 ## Sub-tabs, walks, help and bins
 About has sub-tabs Parish facts / Footpaths / Walks. Help (useful-numbers.html) has sub-tabs Numbers / Report a problem / Bin collections. Hash links work, e.g. about.html#footpaths, useful-numbers.html#bins.
-walks.html lists three circular walks with Leaflet maps; walks/*.gpx and walks/*.geojson are generated from council PRoW geometry plus OpenStreetMap road sections.
+Walks are in about.html#walks; walks.html redirects there. walks/*.gpx and walks/*.geojson are generated from council PRoW geometry plus OpenStreetMap road sections.
 data.json "bins" holds next Manton village and parts-of-Cleatham collections for Today and Help. Rounds differ by address; weekly job refreshes bins from North Lincolnshire Council lookup, especially Christmas and bank holidays. Never publish addresses or UPRNs.
