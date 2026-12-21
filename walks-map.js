@@ -15,8 +15,9 @@
       var pts=g.features[0].geometry.coordinates;
       L.circleMarker([pts[0][1],pts[0][0]],{radius:7,color:'#333f2b',weight:2,fillColor:'#a98a56',fillOpacity:1}).addTo(map).bindPopup('Start and finish');
       map.fitBounds(line.getBounds(),{padding:[38,38],maxZoom:16});
-      setTimeout(function(){map.invalidateSize();map.fitBounds(line.getBounds(),{padding:[38,38],maxZoom:16});},100);
+      var fit=function(){map.invalidateSize();map.fitBounds(line.getBounds(),{padding:[38,38],maxZoom:16});};(window.__walkFits=window.__walkFits||[]).push(fit);setTimeout(fit,100);
     });
   }
+  window.__walksFit=function(){(window.__walkFits||[]).forEach(function(f){f();});};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
