@@ -152,7 +152,9 @@ def main():
         props = p["payload"]["features"][0]["properties"]
         model_run = props.get("modelRunDate", model_run)
         ts = props["timeSeries"]
-        kind = "daily" if "dayMaxScreenTemperature" in ts[0] else "hourly"
+        # First daily entry can be a night-only entry for yesterday (no day
+        # fields), so check the whole series, not just ts[0].
+        kind = "daily" if any("dayMaxScreenTemperature" in e or "nightMinScreenTemperature" in e for e in ts) else "hourly"
         series[kind] = ts
     now = datetime.now(LONDON)
     today = now.date()
