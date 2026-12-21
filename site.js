@@ -1,8 +1,8 @@
 
 const SEASONS={spring:"Spring. Lambing and drilling, with longer evenings. Watch for slow farm traffic.",summer:"Summer. Haymaking and harvest. Tractors and combines may be on the lanes late into the evening.",autumn:"Autumn. Harvest ends and fields are drilled for next year. Expect mud on the roads after rain.",winter:"Winter. Short days and bare hedges. Watch for frost and mud on the lanes."};
 const biggerBtn=document.getElementById('bigger');
-function setBigger(on){document.documentElement.classList.toggle('bigger',on);biggerBtn.setAttribute('aria-pressed',on);biggerBtn.textContent=on?'Make text normal size':'Make text bigger';try{localStorage.setItem('parish-bigger-text-v2',on?'1':'0');}catch(e){}}
-try{if(localStorage.getItem('parish-bigger-text-v2')==='1')setBigger(true);}catch(e){}
+function setBigger(on){document.documentElement.classList.toggle('bigger',on);biggerBtn.setAttribute('aria-pressed',on);biggerBtn.textContent=on?'Make text normal size':'Make text bigger';try{localStorage.setItem('parish-bigger-text-v3',on?'1':'0');}catch(e){}}
+try{if(localStorage.getItem('parish-bigger-text-v3')==='1')setBigger(true);}catch(e){}
 biggerBtn.onclick=()=>setBigger(!document.documentElement.classList.contains('bigger'));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
