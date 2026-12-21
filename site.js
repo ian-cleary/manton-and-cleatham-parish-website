@@ -5,37 +5,39 @@ function setBigger(on){document.documentElement.classList.toggle('bigger',on);bi
 try{if(localStorage.getItem('parish-bigger-text-v3')==='1')setBigger(true);}catch(e){}
 biggerBtn.onclick=()=>setBigger(!document.documentElement.classList.contains('bigger'));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>{const n=Number(v);return Number.isFinite(n)?n:0};
+const safeUrl=u=>{try{const x=new URL(String(u));return x.protocol==='https:'?x.href:null}catch(e){return null}};
 const fmtDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 function itemCard(it){
   const date=it.deadline?`<p><strong>${it.archived?'Deadline was':'Date'}: ${fmtDate(it.deadline)}</strong></p>`:'';
-  const src=it.sourceUrl?`<a href="${esc(it.sourceUrl)}">${esc(it.sourceName)}</a>`:esc(it.sourceName);
+  const u=safeUrl(it.sourceUrl);const src=u?`<a href="${esc(u)}" rel="noopener noreferrer">${esc(it.sourceName)}</a>`:esc(it.sourceName);
   return `<article class="card">${it.archived?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">Source: ${src} · checked ${esc(it.checkedAt)}</p></article>`;
 }
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
-  const _b=document.getElementById('banner');if(_b)_b.src=(data.banner||'banner-winter.webp')+'?v=20261221e';
+  const _b=document.getElementById('banner');if(_b)_b.src=(/^banner-[a-z-]+\.webp$/.test(data.banner||'')?data.banner:'banner-winter.webp')+'?v=20261221e';
   const _s=document.getElementById('seasonline');if(_s)_s.textContent=SEASONS[data.season]||SEASONS.winter;
   const _d=document.getElementById('dateline');if(_d)_d.textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
   const w=data.weather;const weatherEl=document.getElementById('weather');
   if(w&&weatherEl){
     const today=w.days[0];
-    const rain=today.rainMm>0?`, about ${today.rainMm} mm of rain still to come`:(today.rainChance>=60?', rain likely':', little or no rain');
+    const rain=today.rainMm>0?`, about ${num(today.rainMm)} mm of rain still to come`:(today.rainChance>=60?', rain likely':', little or no rain');
     const updated=new Date(w.asOf).toLocaleString('en-GB',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Europe/London'});
     const dayLabel=(d,i)=>i===0?'Today':new Date(d.date+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
-    const rainText=d=>d.rainMm>0?`Rain ${d.rainMm} mm`:(d.rainChance>=30?`Rain chance ${d.rainChance}%`:'Mostly dry');
+    const rainText=d=>d.rainMm>0?`Rain ${num(d.rainMm)} mm`:(d.rainChance>=30?`Rain chance ${num(d.rainChance)}%`:'Mostly dry');
     weatherEl.innerHTML=`
       <div class="weather-head"><h3>Manton weather</h3><p class="weather-updated">${esc(w.source)} forecast, updated ${updated}</p></div>
-      <div class="weather-now"><span class="temp">${w.currentTemp}°C</span>
+      <div class="weather-now"><span class="temp">${num(w.currentTemp)}°C</span>
         <div><p class="weather-summary">${esc(w.currentSummary)}</p>
-        <p class="weather-sub">Today ${today.minTemp}°C to ${today.maxTemp}°C${rain}.</p></div></div>
+        <p class="weather-sub">Today ${num(today.minTemp)}°C to ${num(today.maxTemp)}°C${rain}.</p></div></div>
       <div class="statgrid">
-        <div class="stat"><span class="k">Wind now</span><span class="v">${w.currentWindMph} mph ${esc(w.currentWindDirection)}</span></div>
-        <div class="stat"><span class="k">Sunrise</span><span class="v">${w.sunrise}</span></div>
-        <div class="stat"><span class="k">Sunset</span><span class="v">${w.sunset}</span></div>
+        <div class="stat"><span class="k">Wind now</span><span class="v">${num(w.currentWindMph)} mph ${esc(w.currentWindDirection)}</span></div>
+        <div class="stat"><span class="k">Sunrise</span><span class="v">${esc(w.sunrise)}</span></div>
+        <div class="stat"><span class="k">Sunset</span><span class="v">${esc(w.sunset)}</span></div>
         <div class="stat"><span class="k">Daylight</span><span class="v">${esc(w.daylight.replace(' of daylight',''))}</span></div>
       </div>
       ${w.farmingNotes.length?`<div class="outdoors"><h4>Outdoors today</h4><ul>${w.farmingNotes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:''}
       <div class="forecast"><h4>The next few days</h4>
-      ${w.days.map((d,i)=>`<div class="frow${i===0?' today-row':''}"><span class="fday">${dayLabel(d,i)}</span><span class="fsummary">${esc(d.summary)}${d.minTemp<=0?', frost':''}</span><span class="frain">${rainText(d)} · wind ${d.maxWindMph} mph</span><span class="ftemp"><span class="lo">${d.minTemp}°</span> to ${d.maxTemp}°</span></div>`).join('')}
+      ${w.days.map((d,i)=>`<div class="frow${i===0?' today-row':''}"><span class="fday">${dayLabel(d,i)}</span><span class="fsummary">${esc(d.summary)}${d.minTemp<=0?', frost':''}</span><span class="frain">${rainText(d)} · wind ${num(d.maxWindMph)} mph</span><span class="ftemp"><span class="lo">${num(d.minTemp)}°</span> to ${num(d.maxTemp)}°</span></div>`).join('')}
       </div>`;
   } else if(weatherEl) {
     weatherEl.innerHTML='<p>No forecast is available just now.</p>';
