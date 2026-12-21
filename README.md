@@ -25,3 +25,6 @@ Separate pages, shared style.css and site.js, all driven by data.json:
 index.html (Today, landing), news.html (Current/Archive tabs), planning.html,
 getting-about.html, parish-meeting.html, about.html, useful-numbers.html.
 The daily banner sits at the top of every page. Daily/weekly jobs only update data.json.
+
+## Rights of way
+about.html lists Manton-coded routes from North Lincolnshire Council open data via rowmaps (OGL v3.0, data 30 Apr 2026). rights-of-way.geojson is the parish subset; rights-of-way-map.png is a stored static map with routes overlaid. Refresh both if the council dataset changes; the Definitive Map remains authoritative.
