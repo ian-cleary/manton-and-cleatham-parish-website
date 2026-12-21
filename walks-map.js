@@ -5,7 +5,7 @@
     document.querySelectorAll('.walkmap').forEach(function(el){
       var key=(el.dataset.walk||'').replace('walks/','').replace('.geojson','');
       var g=WALKS[key]; if(!g)return;
-      var map=L.map(el,{scrollWheelZoom:true,touchZoom:true});
+      var map=L.map(el,{scrollWheelZoom:true,touchZoom:true,minZoom:11,maxZoom:18});
       map.attributionControl.setPrefix(false);
       map.setView([53.513,-0.593],14);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>'}).addTo(map);
@@ -14,8 +14,8 @@
       var line=L.geoJSON(g,{style:{color:'#8c4a38',weight:4.5,lineCap:'round'}}).addTo(map);
       var pts=g.features[0].geometry.coordinates;
       L.circleMarker([pts[0][1],pts[0][0]],{radius:7,color:'#333f2b',weight:2,fillColor:'#a98a56',fillOpacity:1}).addTo(map).bindPopup('Start and finish');
-      map.fitBounds(line.getBounds(),{padding:[24,24]});
-      setTimeout(function(){map.invalidateSize();map.fitBounds(line.getBounds(),{padding:[24,24]});},100);
+      map.fitBounds(line.getBounds(),{padding:[38,38],maxZoom:16});
+      setTimeout(function(){map.invalidateSize();map.fitBounds(line.getBounds(),{padding:[38,38],maxZoom:16});},100);
     });
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
