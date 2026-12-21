@@ -4,7 +4,15 @@ Static site for Manton parish, including Cleatham. Plain HTML plus data.json.
 Daily job updates weather and banner in data.json (Met Office, key never in repo).
 Weekly job rechecks news, planning and transport items in data.json.
 
-## Banners (11)
+## Banners
+Event banners take precedence over weather and season on their day, if the file exists:
+banner-new-year-day (1 Jan), banner-easter (Good Friday to Easter Monday, spring used until
+the file exists), banner-st-george (23 Apr), banner-halloween (31 Oct), banner-bonfire (5 Nov,
+pending), banner-remembrance (Remembrance Sunday and 11 Nov, pending),
+banner-christmas-eve (24 Dec, pending), banner-christmas-day (25 Dec, pending),
+banner-boxing-day (26 Dec, pending), banner-new-year-eve (31 Dec, pending).
+Pending events fall back to weather/seasonal; dropping the named file in is enough.
+Easter Sunday and Remembrance Sunday are computed in update_weather.py.
 Seasonal: banner-spring (Mar-May), banner-summer (Jun-Aug), banner-autumn (Sep-Nov), banner-winter (Dec-Feb).
 Weather overrides, most notable wins: snow/sleet -> banner-snow; fog or visibility under 1 km -> banner-fog;
 heavy rain, or rain chance 70%+ with 2 mm+ to come -> banner-rain; dry frost, min 0C or below -> banner-frost;
