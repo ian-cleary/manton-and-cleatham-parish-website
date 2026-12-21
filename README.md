@@ -19,3 +19,9 @@ heavy rain, or rain chance 70%+ with 2 mm+ to come -> banner-rain; dry frost, mi
 gusts 15 m/s+ -> banner-wind; sunny -> banner-sun; overcast -> banner-cloud; otherwise seasonal.
 Combinations: wind and rain gives rain unless gusts reach 20 m/s, then wind. Snow and wind gives snow.
 Logic lives in pick_banner() in update_weather.py; data.json "banner" field is what the page shows.
+
+## Pages
+Separate pages, shared style.css and site.js, all driven by data.json:
+index.html (Today, landing), news.html (Current/Archive tabs), planning.html,
+getting-about.html, parish-meeting.html, about.html, useful-numbers.html.
+The daily banner sits at the top of every page. Daily/weekly jobs only update data.json.
