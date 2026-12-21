@@ -170,8 +170,24 @@ footer p{margin:.45rem 0;max-width:47em}
 .rowmap img{width:100%;height:auto;display:block;border:1px solid var(--line)}
 .rowmap figcaption{color:var(--muted);font-size:.88rem;margin-top:.55rem}
 .swatch{display:inline-block;width:1.4rem;height:.28rem;vertical-align:middle;margin:0 .35rem 0 .8rem}
-.swatch:first-child{margin-left:0}.swatch.foot{background:#46543a}.swatch.bridle{background:#8c4a38}.swatch.restricted{background:#a98a56}
+.swatch:first-child{margin-left:0}.swatch.foot{background:#1f6937}.swatch.bridle{background:#a63022}.swatch.restricted{background:#b87912}
 .tablewrap{overflow-x:auto}
 .rowtable{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .rowtable th,.rowtable td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--line-soft);vertical-align:top}
 .rowtable th{color:var(--green-deep);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.rowmap-wrap{margin:1.2rem 0}
+#rowmap{height:620px;width:100%;border:1px solid var(--line);background:#eef2e8;z-index:0}
+.rowmap-wrap:fullscreen{background:var(--cream,#f7f2e7);padding:0}
+.rowmap-wrap:fullscreen #rowmap{height:100%}
+@media(max-width:640px){#rowmap{height:480px}}
+.rowmap-hint{color:var(--muted);font-size:.88rem;margin:.45rem 0 0}
+.rowmap-legend{background:rgba(255,252,242,.96);border:1px solid #b8ab8a;border-radius:8px;padding:.55rem .7rem;font-size:.82rem;line-height:1.5;color:#26332a;box-shadow:0 1px 5px rgba(0,0,0,.18)}
+.rowmap-legend strong{display:block;margin-bottom:.15rem}
+.rowmap-legend span{display:block;white-space:nowrap}
+.rowmap-legend i{display:inline-block;width:1.7rem;border-top:4px dashed #1f6937;vertical-align:middle;margin-right:.45rem}
+.rowmap-legend i.bridle{border-color:#a63022}.rowmap-legend i.restricted{border-color:#b87912}.rowmap-legend i.boundary{border-color:#26365c}
+.rowmap-fullscreen{width:34px;height:34px;font-size:20px;line-height:1;background:#fff;border:2px solid rgba(0,0,0,.25);border-radius:4px;cursor:pointer}
+.route-label-wrap{background:none;border:none}
+.route-label{display:inline-block;transform:translate(-50%,-130%);background:rgba(255,252,242,.94);border:1.5px solid #46543a;border-radius:999px;padding:.05rem .38rem;font-size:.72rem;font-weight:700;color:#26332a;white-space:nowrap}
+.map-fallback-note{padding:1rem}
+.staticmap{margin-top:1rem}.staticmap summary{cursor:pointer;font-weight:600}
