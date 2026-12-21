@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About the parish · Manton and Cleatham Parish Website</title>
 <meta name="description" content="Weather, local news, planning, buses and roads for Manton and Cleatham, North Lincolnshire.">
-<link rel="stylesheet" href="style.css?v=20261221f">
+<link rel="stylesheet" href="style.css?v=20261221g">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
 <div class="wrap">
@@ -39,8 +40,11 @@
 <li><strong>Byways open to all traffic</strong> may also be used by motor vehicles, but none is listed here.</li>
 </ul>
 <p>Two routes give the parish its main off-road links. <strong>Bridleway 241</strong> runs north from Manton towards Brigg Road and Messingham. <strong>Bridleway 305</strong> runs west from Manton towards Cleatham and the B1400. Footpaths 210 and 249 cross the fields north-west of Manton, while footpaths 243 to 248 form the network around Cleatham and south towards Kirton in Lindsey.</p>
-<figure class="rowmap"><img src="rights-of-way-map.png" width="960" height="720" alt="Map of Manton and Cleatham with public rights of way marked: footpaths in dark green, bridleways in brick red and the restricted byway in ochre">
-<figcaption><span class="swatch foot"></span>Footpath <span class="swatch bridle"></span>Bridleway <span class="swatch restricted"></span>Restricted byway. Routes are simplified for this small map. <a href="https://www.facebook.com/maps/attribution_terms" target="_blank" rel="noopener">© OpenStreetMap contributors, Map Data Legal Notices</a></figcaption></figure>
+<figure class="rowmap-wrap"><div id="rowmap" role="application" aria-label="Interactive map of Manton and Cleatham public rights of way. Drag to move, pinch or use the plus and minus buttons to zoom, tap a route for its number and length."></div>
+<figcaption class="rowmap-hint">Drag to move the map, pinch or scroll to zoom, and tap a route for its number and length. Routes: North Lincolnshire Council open data, Open Government Licence v3.0, contains OS data © Crown copyright and database right 2026. Parish boundary: Office for National Statistics, Open Government Licence v3.0, contains OS data © Crown copyright and database right 2024.</figcaption></figure>
+<details class="staticmap"><summary>Static map, if the interactive map does not load</summary>
+<figure class="rowmap"><img src="rights-of-way-map.png?v=20261221g" width="1468" height="2351" loading="lazy" alt="Map of Manton parish boundary with public rights of way marked and numbered: footpaths in green, bridleways in red and the restricted byway in ochre, with Manton, Cleatham and the B1400 labelled">
+<figcaption><span class="swatch foot"></span>Footpath <span class="swatch bridle"></span>Bridleway <span class="swatch restricted"></span>Restricted byway. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></figcaption></figure></details>
 <p>For a detailed map on the ground, the parish is on <a href="https://shop.osmaps.com/map-of-ancholme-valley/">OS Explorer 281, Ancholme Valley</a>, at 1:25,000. OS Explorer mapping is copyright, so it is linked rather than copied here. The map above uses open council route data over an OpenStreetMap base.</p>
 <h4>Routes in the council dataset</h4>
 <div class="tablewrap"><table class="rowtable"><thead><tr><th>Status</th><th>Number</th><th>Length</th><th>Grid references</th></tr></thead><tbody>
@@ -68,5 +72,7 @@
 </footer>
 </div>
 <script src="site.js?v=20261221e"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="rights-of-way-map.js?v=20261221g"></script>
 </body>
 </html>
