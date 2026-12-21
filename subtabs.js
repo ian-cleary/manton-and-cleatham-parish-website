@@ -4,6 +4,7 @@
   function show(name,push){
     tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.subtab===name?'true':'false');});
     document.querySelectorAll('[data-subpanel]').forEach(function(p){p.hidden=p.dataset.subpanel!==name;});
+    if(name==='walks'){[80,300,800].forEach(function(ms){setTimeout(function(){if(window.__walksFit)window.__walksFit();},ms);});}
     if(name==='footpaths'){[80,300,800].forEach(function(ms){setTimeout(function(){if(window.__rowmapFit)window.__rowmapFit();else if(window.__rowmap)window.__rowmap.invalidateSize();},ms);});}
     if(push&&history.replaceState)history.replaceState(null,'','#'+name);
   }
