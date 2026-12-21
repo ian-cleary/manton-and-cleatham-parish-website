@@ -21,11 +21,17 @@ def season_banner(month):
     if month in (9,10,11): return "banner-autumn.webp", "autumn"
     return "banner-winter.webp", "winter"
 
-def pick_banner(now, codes):
-    """Weather overrides season. Add rain/frost variants here later."""
+HEAVY_RAIN_CODES = {13, 14, 15}
+
+def pick_banner(now, codes, rain_mm=0, rain_chance=0, min_temp=99):
+    """Weather overrides season, in priority order: snow, rain, frost, seasonal."""
     banner, season = season_banner(now.month)
     if any(c in SNOW_CODES for c in codes):
         return "banner-snow.webp", season
+    if any(c in HEAVY_RAIN_CODES for c in codes) or (rain_chance >= 70 and rain_mm >= 2):
+        return "banner-rain.webp", season
+    if min_temp <= 0 and rain_mm < 1:
+        return "banner-frost.webp", season
     return banner, season
 
 def sun_times(d):
@@ -90,7 +96,9 @@ def main():
             "maxWindMph": round(max(e.get("midday10MWindSpeed") or 0, e.get("midnight10MWindSpeed") or 0) * 2.237),
         })
     codes_today = [current.get("significantWeatherCode")] + [daily[0].get("daySignificantWeatherCode"), daily[0].get("nightSignificantWeatherCode")]
-    banner, season = pick_banner(now, [c for c in codes_today if c is not None])
+    banner, season = pick_banner(now, [c for c in codes_today if c is not None],
+        rain_mm=rain_today, rain_chance=daily[0].get("dayProbabilityOfRain") or 0,
+        min_temp=daily[0]["nightMinScreenTemperature"])
     sunrise, sunset = sun_times(today)
     daylight = sunset - sunrise
     notes = []
