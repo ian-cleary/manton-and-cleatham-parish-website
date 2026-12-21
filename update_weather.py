@@ -26,12 +26,59 @@ FOG_CODES = {5, 6}
 SUN_CODES = {0, 1}
 CLOUD_CODES = {7, 8}
 
+def easter_sunday(year):
+    # Anonymous Gregorian computus.
+    a, b, c = year % 19, year // 100, year % 100
+    d, e = b // 4, b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19*a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2*e + 2*i - h - k) % 7
+    m = (a + 11*h + 22*l) // 451
+    month = (h + l - 7*m + 114) // 31
+    day = ((h + l - 7*m + 114) % 31) + 1
+    return date(year, month, day)
+
+def remembrance_sunday(year):
+    d = date(year, 11, 1)
+    first_sunday = d + timedelta(days=(6 - d.weekday()) % 7)
+    return first_sunday + timedelta(days=7)
+
+def event_banner(d):
+    """Event banner filename for a date, or None. Easter uses spring for now
+    (dedicated banner pending); pending events return their future filename
+    and pick_banner falls back if the file does not exist yet."""
+    md = (d.month, d.day)
+    if md == (1, 1): return "banner-new-year-day.webp"
+    easter = easter_sunday(d.year)
+    if easter - timedelta(days=2) <= d <= easter + timedelta(days=1):
+        return "banner-easter.webp"
+    if md == (4, 23): return "banner-st-george.webp"
+    if md == (10, 31): return "banner-halloween.webp"
+    if md == (11, 5): return "banner-bonfire.webp"
+    if d == remembrance_sunday(d.year) or md == (11, 11):
+        return "banner-remembrance.webp"
+    if md == (12, 24): return "banner-christmas-eve.webp"
+    if md == (12, 25): return "banner-christmas-day.webp"
+    if md == (12, 26): return "banner-boxing-day.webp"
+    if md == (12, 31): return "banner-new-year-eve.webp"
+    return None
+
 def pick_banner(now, codes, rain_mm=0, rain_chance=0, min_temp=99, gust_ms=0, visibility_m=None):
-    """Season base, weather overrides, most notable wins:
+    """Event banner first (if its file exists), then season base with weather
+    overrides, most notable wins:
     snow > fog > rain > frost > wind > sun > cloud > seasonal.
     Wind+rain: rain, unless gusts are extreme (>=20 m/s), then wind.
-    Snow+wind: snow."""
+    Snow+wind: snow. Easter weekend falls back to spring until a dedicated
+    banner-easter.webp exists."""
     banner, season = season_banner(now.month)
+    event = event_banner(now.date() if isinstance(now, datetime) else now)
+    if event:
+        if (ROOT / event).exists():
+            return event, season
+        if event == "banner-easter.webp":
+            return "banner-spring.webp", season
     if any(c in SNOW_CODES for c in codes):
         return "banner-snow.webp", season
     if any(c in FOG_CODES for c in codes) or (visibility_m is not None and visibility_m < 1000):
