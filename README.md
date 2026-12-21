@@ -28,3 +28,8 @@ The daily banner sits at the top of every page. Daily/weekly jobs only update da
 
 ## Rights of way
 about.html lists Manton-coded routes from North Lincolnshire Council open data via rowmaps (OGL v3.0, data 30 Apr 2026). rights-of-way.geojson is the parish subset; parish-boundary.geojson is the ONS Dec 2024 parish boundary (OGL). about.html shows an interactive Leaflet map (OSM standard tiles, route popups, legend, scale, fullscreen) via rights-of-way-map.js, with rights-of-way-map.png (1468x2351, OSM base, cased numbered routes, boundary, north arrow, scale) as static fallback. Refresh if datasets change; the Definitive Map remains authoritative.
+
+## Sub-tabs, walks, help and bins
+About has sub-tabs Parish facts / Footpaths / Walks. Help (useful-numbers.html) has sub-tabs Numbers / Report a problem / Bin collections. Hash links work, e.g. about.html#footpaths, useful-numbers.html#bins.
+walks.html lists three circular walks with Leaflet maps; walks/*.gpx and walks/*.geojson are generated from council PRoW geometry plus OpenStreetMap road sections.
+data.json "bins" holds next Manton village and parts-of-Cleatham collections for Today and Help. Rounds differ by address; weekly job refreshes bins from North Lincolnshire Council lookup, especially Christmas and bank holidays. Never publish addresses or UPRNs.
