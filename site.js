@@ -15,7 +15,7 @@ function itemCard(it){
 }
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   const _b=document.getElementById('banner');
-  if(_b){_b.onerror=()=>{_b.onerror=null;_b.src='banner-winter.webp?v=20261221w';};_b.src=(/^banner-[a-z-]+\.webp$/.test(data.banner||'')?data.banner:'banner-winter.webp')+'?v=20261221w';}
+  if(_b){_b.onerror=()=>{_b.onerror=null;_b.src='banner-winter.webp?v=20261221x';};_b.src=(/^banner-[a-z-]+\.webp$/.test(data.banner||'')?data.banner:'banner-winter.webp')+'?v=20261221x';}
   const _s=document.getElementById('seasonline');if(_s)_s.textContent=SEASONS[data.season]||SEASONS.winter;
   const _d=document.getElementById('dateline');if(_d)_d.textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
   const w=data.weather;const weatherEl=document.getElementById('weather');
