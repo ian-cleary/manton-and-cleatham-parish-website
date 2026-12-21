@@ -64,4 +64,16 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
     nd.innerHTML=`<span class="pill">Next deadline</span><p><strong>${fmtDate(upcoming.deadline)}: ${esc(upcoming.title)}</strong></p><p><a href="news.html">Read it under News and deadlines</a></p>`;}}
 const hl=document.getElementById('headlines');
   if(hl){const top=current.slice(0,3);hl.innerHTML=top.length?top.map(i=>`<li><a href="news.html">${esc(i.title)}</a></li>`).join(''):'<li>No current news just now.</li>';}
+
+  const bins=data.bins;
+  if(bins){
+    const todayIso=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+    const upcoming=bins.collections.filter(c=>c.date>=todayIso);
+    const nb=document.getElementById('nextbin');
+    if(nb&&upcoming.length){nb.hidden=false;const c=upcoming[0];
+      nb.innerHTML=`<span class="pill">Bins</span><p><strong>${esc(c.label)}: ${fmtDate(c.date)}</strong></p><p>${esc(c.bins)}. Out by 7am. Rounds differ by address.</p><p><a href="useful-numbers.html#bins">Bin collections and check your address</a></p>`;}
+    const bl=document.getElementById('bin-list');
+    if(bl){bl.innerHTML='<div class="tablewrap"><table class="rowtable"><thead><tr><th>Round</th><th>Date</th><th>Bins</th></tr></thead><tbody>'+
+      upcoming.map(c=>`<tr><td>${esc(c.label)}</td><td>${fmtDate(c.date)}</td><td>${esc(c.bins)}</td></tr>`).join('')+'</tbody></table></div>';}
+  }
 }).catch(()=>{const _w=document.getElementById('weather');if(_w)_w.innerHTML='<p>Sorry, this page could not load. Check your connection and try again.</p>';});
