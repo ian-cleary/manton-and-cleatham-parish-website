@@ -15,7 +15,7 @@ function itemCard(it){
 }
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   const _b=document.getElementById('banner');
-  if(_b){_b.onerror=()=>{_b.onerror=null;_b.src='banner-winter.webp?v=20261221v';};_b.src=(/^banner-[a-z-]+\.webp$/.test(data.banner||'')?data.banner:'banner-winter.webp')+'?v=20261221v';}
+  if(_b){_b.onerror=()=>{_b.onerror=null;_b.src='banner-winter.webp?v=20261221w';};_b.src=(/^banner-[a-z-]+\.webp$/.test(data.banner||'')?data.banner:'banner-winter.webp')+'?v=20261221w';}
   const _s=document.getElementById('seasonline');if(_s)_s.textContent=SEASONS[data.season]||SEASONS.winter;
   const _d=document.getElementById('dateline');if(_d)_d.textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
   const w=data.weather;const weatherEl=document.getElementById('weather');
@@ -49,12 +49,12 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   const tabA=document.getElementById('tab-archive');
   if(archive.length) tabA.textContent=`Archive (${archive.length})`;
   function show(which){
-    document.getElementById('tab-current').setAttribute('aria-selected',which==='current');
+    document.getElementById('tab-current').setAttribute('aria-selected',which==='current');document.getElementById('tab-current').tabIndex=which==='current'?0:-1;tabA.tabIndex=which==='archive'?0:-1;
     tabA.setAttribute('aria-selected',which==='archive');
     if(which==='current') list.innerHTML=current.length?current.map(itemCard).join(''):'<p>No current news items just now. Older items are in the archive.</p>';
     else list.innerHTML='<p>News moves here once its deadline has passed, or a month after it was checked if it has no deadline.</p>'+(archive.length?archive.map(itemCard).join(''):'<p>Nothing in the archive yet.</p>');
   }
-  document.getElementById('tab-current').onclick=()=>show('current');
+  ['tab-current','tab-archive'].forEach(id=>{const b=document.getElementById(id);b.setAttribute('aria-controls','news-list');b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const next=id==='tab-current'?'archive':'current';show(next);document.getElementById('tab-'+next).focus();}};});list.setAttribute('role','tabpanel');document.getElementById('tab-current').onclick=()=>show('current');
   tabA.onclick=()=>show('archive');
   show('current');}
   const planning=data.items.filter(i=>i.category==='planning');
@@ -76,7 +76,7 @@ const hl=document.getElementById('headlines');
     if(nb&&upcoming.length){nb.hidden=false;const c=upcoming[0];
       nb.innerHTML=`<span class="pill">Bins</span><p><strong>${esc(c.label)}: ${fmtDate(c.date)}</strong></p><p>${esc(c.bins)}. Out by 7am. Rounds differ by address.</p><p><a href="useful-numbers.html#bins">Bin collections and check your address</a></p>`;}
     const bl=document.getElementById('bin-list');
-    if(bl){bl.innerHTML='<div class="tablewrap"><table class="rowtable"><thead><tr><th>Round</th><th>Date</th><th>Bins</th></tr></thead><tbody>'+
+    if(bl){bl.innerHTML='<div class="tablewrap"><table class="rowtable"><thead><tr><th scope="col">Round</th><th scope="col">Date</th><th scope="col">Bins</th></tr></thead><tbody>'+
       upcoming.map(c=>`<tr><td>${esc(c.label)}</td><td>${fmtDate(c.date)}</td><td>${esc(c.bins)}</td></tr>`).join('')+'</tbody></table></div>';}
   }
 }).catch(()=>{const _w=document.getElementById('weather');if(_w)_w.innerHTML='<p>Sorry, this page could not load. Check your connection and try again.</p>';});
