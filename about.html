@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About the parish · Manton and Cleatham Parish Website</title>
 <meta name="description" content="Weather, local news, planning, buses and roads for Manton and Cleatham, North Lincolnshire.">
-<link rel="stylesheet" href="style.css?v=20261221g">
+<link rel="stylesheet" href="style.css?v=20261221h">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -15,21 +15,36 @@
 <p class="eyebrow">North Lincolnshire</p>
 <h1>About the parish</h1>
 </header>
-<nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html" aria-current="page">About the parish</a><a href="useful-numbers.html">Useful numbers</a></nav>
+<nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html" aria-current="page">About the parish</a><a href="walks.html">Walks</a><a href="useful-numbers.html">Help</a></nav>
 <figure class="bannerfig"><img class="banner today" id="banner" src="banner-winter.webp?v=20261221e" alt="Illustration of the parish: fields, a tractor at work, rooks overhead, and the church spire and village in the distance under a low sun"></figure>
-<main><section id="about"><h2>About Manton and Cleatham</h2>
+<main><div class="subtabs" role="tablist" aria-label="About sections">
+<button role="tab" aria-selected="true" data-subtab="facts">Parish facts</button>
+<button role="tab" aria-selected="false" data-subtab="footpaths">Footpaths</button>
+<button role="tab" aria-selected="false" data-subtab="walks">Walks</button></div>
+<section id="about" data-subpanel="facts"><h2>Parish facts</h2>
+<article class="card"><h3>The parish at a glance</h3>
+<div class="factgrid">
+<div class="fact"><span class="k">Area</span><span class="v">13.23 km²</span><span>About 5.1 square miles</span></div>
+<div class="fact"><span class="k">Residents</span><span class="v">108</span><span>Census 2021</span></div>
+<div class="fact"><span class="k">Households</span><span class="v">40</span><span>Census 2021</span></div>
+<div class="fact"><span class="k">Council ward</span><span class="v">Ridge</span><span>North Lincolnshire Council</span></div>
+<div class="fact"><span class="k">Parliament</span><span class="v">Scunthorpe</span><span>UK Parliament constituency</span></div>
+<div class="fact"><span class="k">Parish</span><span class="v">Manton</span><span>Including Cleatham</span></div>
+</div>
+<p>Manton is a civil parish, including the hamlet of Cleatham. It has a parish meeting rather than a parish council. The parish boundary is drawn on the footpaths map in the next tab.</p>
+<p class="source">Sources checked 21 December 2026: <a href="https://www.electionmaps.co.uk/parish/E04000568/manton">Manton parish facts, Census 2021 and mapped area</a>; <a href="https://www.electionmaps.co.uk/ward/E05015091/ridge">Ridge ward</a>. Census date 21 March 2021.</p>
+</article>
 <article class="card">
 <h3>A small farming parish</h3>
-<p>Manton and the hamlet of Cleatham are in DN21, near Kirton in Lindsey and Messingham. The 2021 Census counted <strong>108</strong> residents in <strong>40</strong> households.</p>
+<p>Manton and the hamlet of Cleatham are in DN21, near Kirton in Lindsey and Messingham.</p>
 <p>Farming sets the pace of the year: drilling, growing, harvest, then quieter winter months. Please drive gently past horses, livestock and slow machinery, and keep dogs under control near stock.</p>
-<p class="source">Source: <a href="https://www.electionmaps.co.uk/parish/E04000568/manton">Census 2021 figures for Manton</a></p>
 </article>
 <article class="card">
 <h3>Cleatham's long history</h3>
 <p>Cleatham is in the Domesday Book. It is now classed as a deserted medieval village. The settlement shrank from the 1700s, leaving Cleatham House, farms and scattered cottages. An Anglo-Saxon cemetery dug near Cleatham in the 1980s held about 1,500 burials, among the largest found in England.</p>
 <p class="source">Sources: <a href="https://historicengland.org.uk/listing/heritage-gateway/results/record/25aa12ce-f213-4897-9c25-400531bf27e8/MLS2148">Historic England, Cleatham</a> and <a href="https://archaeologydataservice.ac.uk/archives/view/cleatham_cba_2007/">the Cleatham cemetery excavation</a>.</p>
 </article></section>
-<section id="rights-of-way"><h2>Footpaths, bridleways and byways</h2>
+<section id="rights-of-way" data-subpanel="footpaths" hidden><h2>Footpaths, bridleways and byways</h2>
 <article class="card">
 <h3>Walking, riding and cycling in the parish</h3>
 <p>North Lincolnshire Council's open rights of way data lists <strong>12 routes</strong> coded to Manton parish, about <strong>6.6 miles</strong> in total: nine footpaths, two bridleways and one restricted byway. No byway open to all traffic is listed in the parish in that dataset.</p>
@@ -65,14 +80,22 @@
 <p>Please keep to the line of the path, shut gates, keep dogs under close control near livestock and take litter home. Report a blocked path, broken stile or missing sign to North Lincolnshire Council through its definitive map page.</p>
 <p class="source">Sources checked 21 December 2026: <a href="https://www.northlincs.gov.uk/planning-and-environment/definitive-map/">North Lincolnshire Council, Definitive Map</a>; <a href="https://www.rowmaps.com/jsons/NI/">North Lincolnshire rights of way open data</a> (data dated 30 April 2026, Open Government Licence v3.0; contains OS data © Crown copyright and database right 2026); <a href="rights-of-way.geojson">download the parish routes as GeoJSON</a>. The council's Definitive Map and Statement are the legal record. This page and map are for general information and do not replace them.</p>
 </article></section>
+<section data-subpanel="walks" hidden><h2>Walks</h2><article class="card">
+<h3>Three circular walks</h3>
+<p><strong>Manton North Fields</strong>, 1.5 miles, about 35 minutes, no road walking.<br>
+<strong>Manton to Cleatham</strong>, 4.0 miles, about 1 hour 25 minutes.<br>
+<strong>Cleatham Lanes</strong>, 0.9 miles, about 20 minutes.</p>
+<p>Each walk has a map and a GPX file to download on the <a href="walks.html">Walks page</a>.</p>
+</article></section>
 </main>
 <footer>
 <p>This is a community page for Manton parish, including Cleatham. It is not North Lincolnshire Council's website. Items are summarised from the sources linked, with the date checked. Check the source before acting on a deadline. The weather forecast comes from the Met Office.</p>
 <p>No personal phone numbers, emails or home addresses appear here. Spotted an error? Please raise it at the next parish meeting.</p>
 </footer>
 </div>
-<script src="site.js?v=20261221e"></script>
+<script src="site.js?v=20261221h"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="rights-of-way-map.js?v=20261221g"></script>
+<script src="subtabs.js?v=20261221h"></script>
 </body>
 </html>
