@@ -6,7 +6,7 @@
     'Bridleway': { color: '#a63022', dashArray: '14 8' },
     'Restricted byway': { color: '#b87912', dashArray: '14 8' }
   };
-  var map = L.map(el, { scrollWheelZoom: true, touchZoom: true, doubleClickZoom: true, attributionControl: true });
+  var map = L.map(el, { scrollWheelZoom: true, touchZoom: true, doubleClickZoom: true, attributionControl: true, minZoom: 11, maxZoom: 18 });
   map.attributionControl.setPrefix(false); window.__rowmap=map;
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
@@ -85,7 +85,10 @@
         }
       }
     }).addTo(map);
-    map.fitBounds(boundary.getBounds(), { padding: [18, 18] });
+    var bounds=boundary.getBounds();
+    window.__rowmapFit=function(){map.invalidateSize();map.fitBounds(bounds,{padding:[42,42],maxZoom:15});};
+    window.__rowmapFit();
+    setTimeout(window.__rowmapFit,150); setTimeout(window.__rowmapFit,600);
   } catch(e) {
     el.innerHTML = '<p class="map-fallback-note">The interactive map could not load. Use the static map below.</p>';
   }
