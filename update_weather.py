@@ -65,7 +65,16 @@ def event_banner(d):
     if md == (12, 31): return "banner-new-year-eve.webp"
     return None
 
-def pick_banner(now, codes, rain_mm=0, rain_chance=0, min_temp=99, gust_ms=0, visibility_m=None):
+def is_night(now):
+    """Night before sunrise or at/after sunset (Manton sun times)."""
+    sunrise, sunset = sun_times(now.date())
+    return now < sunrise or now >= sunset
+
+def night_variant(banner):
+    night = banner.replace(".webp", "-night.webp")
+    return night if (ROOT / night).exists() else banner
+
+def _pick_banner_day(now, codes, rain_mm=0, rain_chance=0, min_temp=99, gust_ms=0, visibility_m=None, night=None):
     """Event banner first (if its file exists), then season base with weather
     overrides, most notable wins:
     snow > fog > rain > frost > wind > sun > cloud > seasonal.
@@ -97,6 +106,14 @@ def pick_banner(now, codes, rain_mm=0, rain_chance=0, min_temp=99, gust_ms=0, vi
     if any(c in CLOUD_CODES for c in codes):
         return "banner-cloud.webp", season
     return banner, season
+
+def pick_banner(now, codes, rain_mm=0, rain_chance=0, min_temp=99, gust_ms=0, visibility_m=None, night=None):
+    """Day banner from event/weather/season, swapped to its -night variant
+    after sunset and before sunrise; falls back to day if no night file."""
+    banner, season = _pick_banner_day(now, codes, rain_mm, rain_chance, min_temp, gust_ms, visibility_m)
+    if night is None:
+        night = is_night(now) if isinstance(now, datetime) else False
+    return (night_variant(banner) if night else banner), season
 
 def sun_times(d):
     # NOAA solar approximation, Manton.

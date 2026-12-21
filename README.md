@@ -1,7 +1,7 @@
 # Manton and Cleatham Parish Website
 
 Static site for Manton parish, including Cleatham. Plain HTML plus data.json.
-Daily job updates weather and banner in data.json (Met Office, key never in repo).
+Hourly job updates weather and banner in data.json (Met Office, key never in repo).
 Weekly job rechecks news, planning and transport items in data.json.
 
 ## Banners
@@ -17,6 +17,9 @@ Weather overrides, most notable wins: snow/sleet -> banner-snow; fog or visibili
 heavy rain, or rain chance 70%+ with 2 mm+ to come -> banner-rain; dry frost, min 0C or below -> banner-frost;
 gusts 15 m/s+ -> banner-wind; sunny -> banner-sun; overcast -> banner-cloud; otherwise seasonal.
 Combinations: wind and rain gives rain unless gusts reach 20 m/s, then wind. Snow and wind gives snow.
+Every banner has a night version, banner-<name>-night.webp. Between sunset and sunrise
+(Manton sun times in update_weather.py) the night version shows; sunrise to sunset, the day
+version. Missing night file falls back to the day banner. Hourly job applies the switch.
 Logic lives in pick_banner() in update_weather.py; data.json "banner" field is what the page shows.
 
 ## Pages
