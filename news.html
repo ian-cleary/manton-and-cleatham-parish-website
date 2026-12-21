@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News and deadlines · Manton and Cleatham Parish Website</title>
+<meta name="description" content="Weather, local news, planning, buses and roads for Manton and Cleatham, North Lincolnshire.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="">
+<p class="eyebrow">Manton and Cleatham · North Lincolnshire</p>
+<h1>News and deadlines</h1>
+<p class="standfirst">Weather, local news, planning, buses and roads.</p>
+<p style="margin:.3em 0"><button id="bigger" aria-pressed="false">Make text bigger</button> <span id="dateline"></span></p>
+</header>
+<nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html" aria-current="page">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html">About the parish</a><a href="useful-numbers.html">Useful numbers</a></nav>
+<p style="margin:12px 0 8px"><img class="banner today" id="banner" src="banner-winter.webp" alt="Illustration of the parish: fields and a red barn, a tractor at work, rooks overhead, and the church spire and village in the distance under a low sun"></p>
+<main><section id="news"><h2>News and deadlines</h2>
+<p>North Lincolnshire news that affects people here.</p>
+<div class="tabs" role="tablist" aria-label="Current news or archive">
+<button role="tab" id="tab-current" aria-selected="true">Current</button>
+<button role="tab" id="tab-archive" aria-selected="false">Archive</button>
+</div>
+<div id="news-list"></div></section></main>
+<footer>
+<p>This is a community page for Manton parish, including Cleatham. It is not North Lincolnshire Council's website. Items are summarised from the sources linked, with the date checked. Check the source before acting on a deadline. The weather forecast comes from the Met Office.</p>
+<p>No personal phone numbers, emails or home addresses appear here. Spotted an error? Please raise it at the next parish meeting.</p>
+</footer>
+</div>
+<script src="site.js"></script>
+</body>
+</html>
