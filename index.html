@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manton and Cleatham Parish Website</title>
+<meta name="description" content="Weather, local news, planning, buses and roads for Manton and Cleatham, North Lincolnshire.">
+<style>
+:root{--cream:#faf3e3;--paper:#fffdf6;--ink:#24301f;--muted:#5c6650;--green:#3f5a2e;--sage:#dfe6cf;--ochre:#c98a2b;--brick:#a4442c;--line:#d8cfae}
+*{box-sizing:border-box}
+html{font-size:19px;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Atkinson Hyperlegible",Verdana,Geneva,system-ui,sans-serif;line-height:1.55}
+a{color:#1d4e89}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px 48px}
+header{padding:28px 0 8px}
+.eyebrow{letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-size:.82rem;margin:0}
+h1{font-size:2.2rem;line-height:1.15;margin:.2em 0}
+.standfirst{font-size:1.12rem;max-width:42em}
+button{font:inherit;background:var(--green);color:#fff;border:0;border-radius:999px;padding:.55em 1.1em;cursor:pointer;min-height:48px}
+nav{position:sticky;top:0;background:var(--cream);border-top:2px solid var(--line);border-bottom:2px solid var(--line);padding:10px 0;z-index:5;display:flex;flex-wrap:wrap;gap:8px}
+nav a{background:var(--paper);border:2px solid var(--line);border-radius:999px;padding:.45em .9em;text-decoration:none;color:var(--ink);font-weight:700}
+section{margin-top:40px}
+h2{font-size:1.7rem;border-bottom:4px solid var(--ochre);padding-bottom:.2em}
+.banner{width:100%;height:auto;border-radius:18px;border:2px solid var(--line);display:block}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+.pill{display:inline-block;background:var(--sage);color:var(--green);font-weight:700;border-radius:999px;padding:.15em .8em;font-size:.88rem}
+.pill.archived{background:#e8e2d2;color:var(--muted)}
+.source{color:var(--muted);font-size:.92rem}
+.weather-now{font-size:1.25rem}
+.temp{font-size:3.2rem;font-weight:800;line-height:1}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.day{background:var(--sage);border-radius:14px;padding:14px}
+.day h4{margin:.1em 0}
+.tabs{display:flex;gap:10px;margin:16px 0}
+.tabs button{background:var(--paper);color:var(--ink);border:2px solid var(--green)}
+.tabs button[aria-selected="true"]{background:var(--green);color:#fff}
+.numbers{list-style:none;padding:0}
+.numbers li{display:flex;justify-content:space-between;gap:16px;align-items:center;background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+.numbers a{font-weight:800;font-size:1.15rem;white-space:nowrap}
+footer{margin-top:48px;border-top:2px solid var(--line);padding-top:18px;color:var(--muted)}
+dt{font-weight:800;margin-top:14px}
+dd{margin:0}
+@media (max-width:560px){html{font-size:18px}h1{font-size:1.8rem}.numbers li{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p class="eyebrow">Manton and Cleatham · North Lincolnshire</p>
+<h1>Parish news and information</h1>
+<p class="standfirst">Weather, local news, planning, buses and roads. Each item gives its source and the date it was checked.</p>
+<p><button id="bigger" aria-label="Make the text bigger">Make text bigger</button></p>
+<p id="dateline"></p>
+</header>
+<nav aria-label="Sections of this page">
+<a href="#today">Today</a><a href="#news">News and deadlines</a><a href="#planning">Planning</a><a href="#getting-about">Buses and roads</a><a href="#parish-meeting">Parish meeting</a><a href="#about">About the parish</a><a href="#useful-numbers">Useful numbers</a>
+</nav>
+
+<section id="today">
+<img class="banner" id="banner" src="banner-winter.webp" alt="Illustration of the parish: fields and a red barn, a tractor at work, rooks overhead, and the church spire and village in the distance under a low sun">
+<h2>Today in Manton and Cleatham</h2>
+<p id="seasonline"></p>
+<div class="card" id="weather"><p>Loading the forecast…</p></div>
+<div class="card" id="nextdeadline" hidden></div>
+</section>
+
+<section id="news">
+<h2>News and deadlines</h2>
+<p>North Lincolnshire news that affects people here.</p>
+<div class="tabs" role="tablist" aria-label="Current news or archive">
+<button role="tab" id="tab-current" aria-selected="true">Current</button>
+<button role="tab" id="tab-archive" aria-selected="false">Archive</button>
+</div>
+<div id="news-list"></div>
+</section>
+
+<section id="planning">
+<h2>Planning matters</h2>
+<p>The parish meeting does not decide planning applications. North Lincolnshire Council does, except for the largest projects, which the Government decides. Residents can comment, and the meeting can pass on parish views.</p>
+<div id="planning-list"></div>
+</section>
+
+<section id="getting-about">
+<h2>Buses, roads and phones</h2>
+<article class="card">
+<span class="pill">Book a bus</span>
+<h3>Connect2: book a bus when you need one</h3>
+<p>Connect2 has no fixed timetable. Book a journey and the bus picks you up from a meeting point near you. It covers North Lincolnshire, including Scunthorpe where the service applies. North Lincolnshire Council runs it with East Yorkshire Motor Services.</p>
+<h4>Book by phone</h4>
+<p>Ring <a href="tel:01724297777">01724 297777</a>, Monday to Saturday, 8am to 5pm. Closed on bank holidays.</p>
+<p>You can also email connect2@northlincs.gov.uk.</p>
+<h4>Book with the app</h4>
+<p>The free Connect2 North Lincs app is on the Apple App Store and Google Play. It finds your nearest meeting point, takes bookings and payment, and shows the bus on its way.</p>
+<ul>
+<li>Hours: Monday to Friday, 7am to 7pm. Saturday, 8am to 6pm.</li>
+<li>Book on the day or up to 7 days ahead, by app or phone.</li>
+<li>Adult single fares start at £2.50 and are capped at £3 a trip. Under-19s pay less. Pay in the app or on the bus.</li>
+<li>Community hubs can help you get started, in person or by phone. You do not need a smartphone.</li>
+</ul>
+<p class="source">Source: <a href="https://www.northlincs.gov.uk/roads-paths-and-transport/public-transport-and-amenities/bus-services-and-information/connect2/">North Lincolnshire Council, Connect2</a> · checked 21 December 2026. Check fares and hours before you travel.</p>
+</article>
+<article class="card">
+<h3>Other buses</h3>
+<ul>
+<li>Stagecoach 100 runs Scunthorpe, Messingham, Scotter and Gainsborough. It is roughly hourly in the daytime, Monday to Saturday, and stops on Brigg Road in Messingham. No Sunday service. Christmas and New Year times differ. <a href="https://bustimes.org/services/100-gainsborough-lincoln-2">See the 100 timetable</a></li>
+<li>Kirton in Lindsey has the 94 (Hornsby) and 103 (Stagecoach), as well as Connect2. <a href="https://www.kirtoninlindseytowncouncil.gov.uk/public-transport/">Kirton in Lindsey public transport page</a></li>
+<li>Timetables change, especially at Christmas. Check the day before you travel, and allow extra time in frost, fog or flooding.</li>
+</ul>
+<p class="source">Checked 21 December 2026.</p>
+</article>
+<article class="card">
+<h3>Roads and roadworks</h3>
+<div id="transport-list"></div>
+<ul>
+<li>Potholes, flooding, fallen trees and broken signs: ring North Lincolnshire Council on <a href="tel:01724297000">01724 297000</a>. If someone is in danger, ring 101, or 999 in an emergency.</li>
+<li>Mud left on the road is a hazard. Farmers should clear it as soon as they reasonably can and put warning signs out meanwhile. Drivers should slow down.</li>
+<li>Power cut: ring 105, free, any time. Water problems: Anglian Water, 03457 145 145.</li>
+</ul>
+</article>
+<article class="card">
+<h3>Phones and broadband</h3>
+<p>Signal varies from lane to lane, and room to room. Check coverage for your address before signing a contract, and ask neighbours what works at their house. If a care alarm or medical equipment uses your landline, tell your provider. They must make sure you can still call for help in a power cut as old lines are replaced.</p>
+</article>
+</section>
+
+<section id="parish-meeting">
+<h2>The parish meeting</h2>
+<article class="card">
+<h3>We have a parish meeting, not a parish council</h3>
+<p>Manton is too small for a parish council. Everyone on the electoral register here is part of the <strong>parish meeting</strong> instead. It is one of only three in North Lincolnshire. The parish is in North Lincolnshire Council's Ridge ward. The council runs roads, bins, planning, social care and other main services.</p>
+<ul>
+<li>The meeting meets at least twice a year. The annual meeting is between 1 March and 1 June and starts no earlier than 6pm.</li>
+<li>Every registered elector in the parish can attend, speak and vote.</li>
+<li>It discusses parish affairs, agrees the parish precept (the parish part of council tax) and passes parish views to the council and others, for example on planning.</li>
+<li>Notice goes up in the parish at least seven clear days before each meeting.</li>
+</ul>
+</article>
+<article class="card">
+<h3>Chair and clerk</h3>
+<dl>
+<dt>Chair of the parish meeting</dt>
+<dd>Ian Cleary, elected 7 December 2026. He chairs meetings and represents the parish between them.</dd>
+<dt>Clerk</dt>
+<dd>Caroline Fielder-Shattell. She keeps the records, minutes and accounts and deals with official letters.</dd>
+<dt>Contact</dt>
+<dd>There is no public contact address yet. One will go here when it is agreed. Until then, raise parish matters at a meeting. For council services, ring North Lincolnshire Council on <a href="tel:01724297000">01724 297000</a>.</dd>
+</dl>
+</article>
+<article class="card">
+<h3>New to the parish?</h3>
+<ul>
+<li>Register to vote at your new address. That lets you take part in parish meetings and elections.</li>
+<li>Tell North Lincolnshire Council you have moved, for council tax and bins.</li>
+<li>Come to the next parish meeting and say hello.</li>
+</ul>
+</article>
+</section>
+
+<section id="about">
+<h2>About Manton and Cleatham</h2>
+<article class="card">
+<h3>A small farming parish</h3>
+<p>Manton and the hamlet of Cleatham are in DN21, near Kirton in Lindsey and Messingham. The 2021 Census counted <strong>108</strong> residents in <strong>40</strong> households.</p>
+<p>Farming sets the pace of the year: drilling, growing, harvest, then quieter winter months. Please drive gently past horses, livestock and slow machinery, and keep dogs under control near stock.</p>
+<p class="source">Source: <a href="https://www.electionmaps.co.uk/parish/E04000568/manton">Census 2021 figures for Manton</a></p>
+</article>
+<article class="card">
+<h3>Cleatham's long history</h3>
+<p>Cleatham is in the Domesday Book. It is now classed as a deserted medieval village. The settlement shrank from the 1700s, leaving Cleatham House, farms and scattered cottages. An Anglo-Saxon cemetery dug near Cleatham in the 1980s held about 1,500 burials, among the largest found in England.</p>
+<p class="source">Sources: <a href="https://historicengland.org.uk/listing/heritage-gateway/results/record/25aa12ce-f213-4897-9c25-400531bf27e8/MLS2148">Historic England, Cleatham</a> and <a href="https://archaeologydataservice.ac.uk/archives/view/cleatham_cba_2007/">the Cleatham cemetery excavation</a>.</p>
+</article>
+</section>
+
+<section id="useful-numbers">
+<h2>Useful numbers</h2>
+<ul class="numbers">
+<li><span>Emergency: police, fire, ambulance</span><a href="tel:999" aria-label="Ring Emergency: police, fire, ambulance on 999">999</a></li>
+<li><span>Police, not an emergency</span><a href="tel:101" aria-label="Ring Police, not an emergency on 101">101</a></li>
+<li><span>NHS medical advice</span><a href="tel:111" aria-label="Ring NHS medical advice on 111">111</a></li>
+<li><span>North Lincolnshire Council</span><a href="tel:01724297000" aria-label="Ring North Lincolnshire Council on 01724 297000">01724 297000</a></li>
+<li><span>Connect2 bus bookings</span><a href="tel:01724297777" aria-label="Ring Connect2 bus bookings on 01724 297777">01724 297777</a></li>
+<li><span>Home Choice Lincs housing register</span><a href="tel:01472326296" aria-label="Ring Home Choice Lincs housing register on 01472 326296 (option 2)">01472 326296 (option 2)</a></li>
+<li><span>Power cut</span><a href="tel:105" aria-label="Ring Power cut on 105">105</a></li>
+<li><span>Anglian Water emergencies</span><a href="tel:03457145145" aria-label="Ring Anglian Water emergencies on 03457 145 145">03457 145 145</a></li>
+</ul>
+<p>Tap a number to ring it. Council and Connect2 numbers checked 21 December 2026.</p>
+</section>
+
+<footer>
+<p>This is a community page for Manton parish, including Cleatham. It is not North Lincolnshire Council's website. Items are summarised from the sources linked, with the date checked. Check the source before acting on a deadline. The weather forecast comes from the Met Office.</p>
+<p>No personal phone numbers, emails or home addresses appear here. Spotted an error? Please raise it at the next parish meeting.</p>
+</footer>
+</div>
+<script>
+const SEASONS={spring:"Spring. Lambing and drilling, with longer evenings. Watch for slow farm traffic.",summer:"Summer. Haymaking and harvest. Tractors and combines may be on the lanes late into the evening.",autumn:"Autumn. Harvest ends and fields are drilled for next year. Expect mud on the roads after rain.",winter:"Winter. Short days and bare hedges. Watch for frost and mud on the lanes."};
+let zoom=1;
+document.getElementById('bigger').onclick=e=>{zoom=zoom>=1.3?1:+(zoom+0.15).toFixed(2);document.documentElement.style.fontSize=(19*zoom)+'px';e.target.textContent=zoom>=1.3?'Text size: largest. Tap for normal':'Make text bigger';};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+function itemCard(it){
+  const date=it.deadline?`<p><strong>${it.archived?'Deadline was':'Date'}: ${fmtDate(it.deadline)}</strong></p>`:'';
+  const src=it.sourceUrl?`<a href="${esc(it.sourceUrl)}">${esc(it.sourceName)}</a>`:esc(it.sourceName);
+  return `<article class="card">${it.archived?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">Source: ${src} · checked ${esc(it.checkedAt)}</p></article>`;
+}
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
+  document.getElementById('banner').src=data.banner||'banner-winter.webp';
+  document.getElementById('seasonline').textContent=SEASONS[data.season]||SEASONS.winter;
+  document.getElementById('dateline').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  const w=data.weather;
+  if(w){
+    const today=w.days[0];
+    const rain=today.rainMm>0?`, about ${today.rainMm} mm of rain still to come`:(today.rainChance>=60?', rain likely':', little or no rain');
+    const updated=new Date(w.asOf).toLocaleString('en-GB',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:false,timeZone:'Europe/London'});
+    document.getElementById('weather').innerHTML=`
+      <p class="weather-now">Manton weather now</p>
+      <p><span class="temp">${w.currentTemp}°C</span> ${esc(w.currentSummary)}</p>
+      <p>Today: ${today.minTemp}°C to ${today.maxTemp}°C${rain}.</p>
+      <p>Wind ${w.currentWindMph} mph from the ${esc(w.currentWindDirection)}.</p>
+      <p>Sunrise ${w.sunrise} · Sunset ${w.sunset}<br>${esc(w.daylight)}</p>
+      <h3>Outdoors today</h3><ul>${w.farmingNotes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
+      <h3>The next few days</h3><div class="days">${w.days.map((d,i)=>`<div class="day"><h4>${i===0?'Today':esc(d.label)}</h4><p>${esc(d.summary)}<br>${d.minTemp}°C to ${d.maxTemp}°C<br>${d.rainMm>0?`Rain about ${d.rainMm} mm`:(d.rainChance>=30?`Chance of rain ${d.rainChance}%`:'Mostly dry')}<br>Wind up to ${d.maxWindMph} mph${d.minTemp<=0?'<br>Frost expected':''}</p></div>`).join('')}</div>
+      <p class="source">${esc(w.source)} forecast, updated ${updated}.</p>`;
+  } else {
+    document.getElementById('weather').innerHTML='<p>No forecast is available just now.</p>';
+  }
+  const news=data.items.filter(i=>i.category==='news');
+  const current=news.filter(i=>!i.archived), archive=news.filter(i=>i.archived);
+  const list=document.getElementById('news-list');
+  const tabA=document.getElementById('tab-archive');
+  if(archive.length) tabA.textContent=`Archive (${archive.length})`;
+  function show(which){
+    document.getElementById('tab-current').setAttribute('aria-selected',which==='current');
+    tabA.setAttribute('aria-selected',which==='archive');
+    if(which==='current') list.innerHTML=current.length?current.map(itemCard).join(''):'<p>No current news items just now. Older items are in the archive.</p>';
+    else list.innerHTML='<p>News moves here once its deadline has passed, or a month after it was checked if it has no deadline.</p>'+(archive.length?archive.map(itemCard).join(''):'<p>Nothing in the archive yet.</p>');
+  }
+  document.getElementById('tab-current').onclick=()=>show('current');
+  tabA.onclick=()=>show('archive');
+  show('current');
+  const planning=data.items.filter(i=>i.category==='planning');
+  document.getElementById('planning-list').innerHTML=planning.length?planning.map(itemCard).join(''):'<p>No planning items at the moment.</p>';
+  const transport=data.items.filter(i=>i.category==='transport'&&!i.archived);
+  document.getElementById('transport-list').innerHTML=transport.length?transport.map(itemCard).join(''):'<p>No closures affecting the parish are listed just now.</p>';
+  const upcoming=current.filter(i=>i.deadline&&i.deadline>=new Date().toISOString().slice(0,10)).sort((a,b)=>a.deadline.localeCompare(b.deadline))[0];
+  if(upcoming){
+    const nd=document.getElementById('nextdeadline');nd.hidden=false;
+    nd.innerHTML=`<span class="pill">Next deadline</span><p><strong>${fmtDate(upcoming.deadline)}: ${esc(upcoming.title)}</strong></p><p><a href="#news">Read it under News and deadlines</a></p>`;
+  }
+}).catch(()=>{document.getElementById('weather').innerHTML='<p>Sorry, this page could not load. Check your connection and try again.</p>';});
+</script>
+</body>
+</html>
