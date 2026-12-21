@@ -12,19 +12,20 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=20261221q">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=20261221q">
 <meta name="theme-color" content="#333f2b">
-<link rel="stylesheet" href="style.css?v=20261221v">
+<link rel="stylesheet" href="style.css?v=20261221w">
 <link rel="stylesheet" href="leaflet/leaflet.css?v=20261221k">
 </head>
 <body>
 <div class="wrap">
+<a class="skip-link" href="#main">Skip to main content</a>
 <header>
 <div class="topbar"><span id="dateline"></span><button id="bigger" aria-pressed="false">Make text bigger</button></div>
 <p class="eyebrow">North Lincolnshire</p>
 <h1>About the parish</h1>
 </header>
 <nav aria-label="Parish website pages"><a href="index.html">Today</a><a href="news.html">News and deadlines</a><a href="planning.html">Planning</a><a href="getting-about.html">Buses and roads</a><a href="parish-meeting.html">Parish meeting</a><a href="about.html" aria-current="page">About the parish</a><a href="useful-numbers.html">Help</a></nav>
-<figure class="bannerfig"><img class="banner today" id="banner" src="banner-winter.webp?v=20261221v" alt="Illustration of the parish: fields, a tractor at work, rooks overhead, and the church spire and village in the distance under a low sun"></figure>
-<main><div class="subtabs" role="tablist" aria-label="About sections">
+<figure class="bannerfig"><img class="banner today" id="banner" src="banner-winter.webp?v=20261221w" alt=""></figure>
+<main id="main" tabindex="-1"><div class="subtabs" role="tablist" aria-label="About sections">
 <button role="tab" aria-selected="true" data-subtab="facts">Parish facts</button>
 <button role="tab" aria-selected="false" data-subtab="footpaths">Footpaths</button>
 <button role="tab" aria-selected="false" data-subtab="walks">Walks</button></div>
@@ -69,7 +70,7 @@
 <figcaption><span class="swatch foot"></span>Footpath <span class="swatch bridle"></span>Bridleway <span class="swatch restricted"></span>Restricted byway. <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></figcaption></figure></details>
 <p>For a detailed map on the ground, the parish is on <a href="https://shop.osmaps.com/map-of-ancholme-valley/">OS Explorer 281, Ancholme Valley</a>, at 1:25,000. OS Explorer mapping is copyright, so it is linked rather than copied here. The map above uses open council route data over an OpenStreetMap base.</p>
 <h4>Routes in the council dataset</h4>
-<div class="tablewrap"><table class="rowtable"><thead><tr><th>Status</th><th>Number</th><th>Length</th><th>Grid references</th></tr></thead><tbody>
+<div class="tablewrap"><table class="rowtable"><thead><tr><th scope="col">Status</th><th scope="col">Number</th><th scope="col">Length</th><th scope="col">Grid references</th></tr></thead><tbody>
 <tr><td>Bridleway</td><td>241</td><td>1.11 miles (1.78 km)</td><td>SE933028 to SE933045</td></tr>
 <tr><td>Bridleway</td><td>305</td><td>1.34 miles (2.15 km)</td><td>SE911020 to SE932025</td></tr>
 <tr><td>Restricted byway</td><td>1</td><td>0.11 miles (0.18 km)</td><td>SE935026 to SE934027</td></tr>
@@ -93,35 +94,35 @@
 <section><h2>Manton North Fields</h2><article class="card">
 <p><strong>1.5 miles (2.5 km), about 35 minutes. No road walking.</strong></p>
 <p>Start in Manton where bridleway 241 leaves the village to the north. Follow bridleway 241 north across the fields, turn west on footpath 249, then south-east on footpath 210 back towards Manton. A short stretch of bridleway 241 brings you back to the start.</p>
-<div class="walkmap" data-walk="walks/manton-north-fields.geojson" aria-label="Map of the Manton North Fields circular walk"></div>
+<div role="region" class="walkmap" data-walk="walks/manton-north-fields.geojson" aria-label="Map of the Manton North Fields circular walk"></div>
 <p><a href="walks/manton-north-fields.gpx" download>Download GPX: Manton North Fields</a></p>
 </article></section>
 
 <section><h2>Manton to Cleatham</h2><article class="card">
 <p><strong>4.0 miles (6.4 km), about 1 hour 25 minutes.</strong></p>
 <p>Start in Manton and follow bridleway 305 west towards Cleatham and the B1400. Cross to footpath 243 and follow it south-east to Kirton Road. Walk east along Kirton Road, then take footpath 244 east and footpath 245 to the lane. Follow the lane north back into Manton. Road sections: Kirton Road and the lane north to Manton. Take care where there is no pavement.</p>
-<div class="walkmap" data-walk="walks/manton-to-cleatham.geojson" aria-label="Map of the Manton to Cleatham circular walk"></div>
+<div role="region" class="walkmap" data-walk="walks/manton-to-cleatham.geojson" aria-label="Map of the Manton to Cleatham circular walk"></div>
 <p><a href="walks/manton-to-cleatham.gpx" download>Download GPX: Manton to Cleatham</a></p>
 </article></section>
 
 <section><h2>Cleatham Lanes</h2><article class="card">
 <p><strong>0.9 miles (1.5 km), about 20 minutes.</strong></p>
 <p>A short loop south of Cleatham. Follow footpath 246 south to Kirton Road, walk east along Kirton Road and north up Cleatham Road, then west on footpath 245 to rejoin footpath 246. Road sections: Kirton Road and Cleatham Road.</p>
-<div class="walkmap" data-walk="walks/cleatham-lanes.geojson" aria-label="Map of the Cleatham Lanes circular walk"></div>
+<div role="region" class="walkmap" data-walk="walks/cleatham-lanes.geojson" aria-label="Map of the Cleatham Lanes circular walk"></div>
 <p><a href="walks/cleatham-lanes.gpx" download>Download GPX: Cleatham Lanes</a></p>
 <p class="source">Routes built 21 December 2026 from North Lincolnshire Council open rights of way data, Open Government Licence v3.0, contains OS data © Crown copyright and database right 2026, with road sections from OpenStreetMap, © OpenStreetMap contributors. The council Definitive Map and Statement are the legal record. Check conditions on the ground and take a map: OS Explorer 281, Ancholme Valley.</p>
 </article></section>
 </section>
-</main>
+<noscript><p class="card">This page needs JavaScript for the weather and latest items. The parish information above still works. Ring North Lincolnshire Council on 01724 297000 for council services.</p></noscript></main>
 <footer>
 <p>This is a community page for Manton parish, including Cleatham. It is not North Lincolnshire Council's website. Items are summarised from the sources linked, with the date checked. Check the source before acting on a deadline. The weather forecast comes from the Met Office.</p>
 <p>No personal phone numbers, emails or home addresses appear here. Spotted an error? Please raise it at the next parish meeting.</p>
 </footer>
 </div>
-<script src="site.js?v=20261221v"></script>
+<script src="site.js?v=20261221w"></script>
 <script src="leaflet/leaflet.js?v=20261221k"></script>
 <script src="rights-of-way-map.js?v=20261221k"></script>
 <script src="walks-map.js?v=20261221k"></script>
-<script src="subtabs.js?v=20261221k"></script>
+<script src="subtabs.js?v=20261221w"></script>
 </body>
 </html>
