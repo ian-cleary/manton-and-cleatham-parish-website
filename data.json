@@ -1,5 +1,5 @@
 {
-  "banner": "banner-sun.webp",
+  "banner": "banner-winter-sun.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
@@ -134,8 +134,8 @@
       "deadline": null,
       "statusLabel": "Money for projects",
       "title": "Grants for community and environmental projects",
-      "summary": "North Lincolnshire Council community grants are open. Its Enhancing our Environment Fund pays up to 90% of a project, to a maximum of £15,000. Community orchards, tree planting, rainwater harvesting, composting, clean energy for community buildings and sustainable travel planning can all qualify.",
-      "detail": "Groups normally put in at least 10% or £5,000, whichever is less. Check with the grants team whether a parish meeting can apply: 01724 297000 or communitygrants@northlincs.gov.uk.",
+      "summary": "North Lincolnshire Council community grants are open. Its Enhancing our Environment Fund pays up to 90% of a project, to a maximum of \u00a315,000. Community orchards, tree planting, rainwater harvesting, composting, clean energy for community buildings and sustainable travel planning can all qualify.",
+      "detail": "Groups normally put in at least 10% or \u00a35,000, whichever is less. Check with the grants team whether a parish meeting can apply: 01724 297000 or communitygrants@northlincs.gov.uk.",
       "sourceName": "North Lincolnshire Council",
       "sourceUrl": "https://www.northlincs.gov.uk/community-advice-and-support/community-funding-and-grants/"
     },
