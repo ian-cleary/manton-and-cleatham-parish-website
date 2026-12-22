@@ -71,6 +71,8 @@ def is_night(now):
     return now < sunrise or now >= sunset
 
 def night_variant(banner):
+    if banner == "banner-winter-sun.webp":
+        return "banner-winter-night.webp"
     night = banner.replace(".webp", "-night.webp")
     return night if (ROOT / night).exists() else banner
 
@@ -102,6 +104,8 @@ def _pick_banner_day(now, codes, rain_mm=0, rain_chance=0, min_temp=99, gust_ms=
     if gust_ms >= 15:
         return "banner-wind.webp", season
     if any(c in SUN_CODES for c in codes):
+        if season == "winter":
+            return "banner-winter-sun.webp", season
         return "banner-sun.webp", season
     if any(c in CLOUD_CODES for c in codes):
         return "banner-cloud.webp", season
