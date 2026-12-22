@@ -3,12 +3,12 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-22T05:59:44.875325Z",
-    "sourceUpdatedAt": "2026-12-22T05:00Z",
+    "asOf": "2026-12-22T06:59:48.554222Z",
+    "sourceUpdatedAt": "2026-12-22T06:00Z",
     "currentTemp": 3,
     "currentSummary": "Clear",
-    "currentWindMph": 6,
-    "currentWindDirection": "west",
+    "currentWindMph": 7,
+    "currentWindDirection": "north-west",
     "sunrise": "08:16",
     "sunset": "15:44",
     "daylight": "7 hours 28 minutes of daylight",
@@ -36,16 +36,16 @@
         "symbol": "7",
         "rainChance": 6,
         "rainMm": 0,
-        "maxWindMph": 13
+        "maxWindMph": 12
       },
       {
         "date": "2026-12-24",
         "label": "Thursday 24 December",
         "maxTemp": 13,
-        "minTemp": 11,
+        "minTemp": 12,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 7,
+        "rainChance": 9,
         "rainMm": 0,
         "maxWindMph": 15
       },
@@ -56,20 +56,20 @@
         "minTemp": 8,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 12,
+        "rainChance": 10,
         "rainMm": 0,
-        "maxWindMph": 13
+        "maxWindMph": 14
       },
       {
         "date": "2026-12-26",
         "label": "Saturday 26 December",
         "maxTemp": 9,
         "minTemp": 4,
-        "summary": "Heavy rain showers",
-        "symbol": "14",
-        "rainChance": 59,
+        "summary": "Heavy rain",
+        "symbol": "15",
+        "rainChance": 80,
         "rainMm": null,
-        "maxWindMph": 16
+        "maxWindMph": 15
       }
     ]
   },
