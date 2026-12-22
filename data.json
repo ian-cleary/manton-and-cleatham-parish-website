@@ -1,13 +1,13 @@
 {
-  "banner": "banner-winter-night.webp",
+  "banner": "banner-sun-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-21T23:01:14.360703Z",
-    "sourceUpdatedAt": "2026-12-21T22:00Z",
+    "asOf": "2026-12-22T00:00:38.203085Z",
+    "sourceUpdatedAt": "2026-12-21T23:00Z",
     "currentTemp": 5,
     "currentSummary": "Partly cloudy",
-    "currentWindMph": 12,
+    "currentWindMph": 9,
     "currentWindDirection": "north-west",
     "sunrise": "08:16",
     "sunset": "15:44",
@@ -17,17 +17,6 @@
     ],
     "days": [
       {
-        "date": "2026-12-21",
-        "label": "Monday 21 December",
-        "maxTemp": 6,
-        "minTemp": 3,
-        "summary": "Light rain",
-        "symbol": "12",
-        "rainChance": 94,
-        "rainMm": 0,
-        "maxWindMph": 14
-      },
-      {
         "date": "2026-12-22",
         "label": "Tuesday 22 December",
         "maxTemp": 7,
@@ -36,7 +25,7 @@
         "symbol": "1",
         "rainChance": 0,
         "rainMm": 0,
-        "maxWindMph": 9
+        "maxWindMph": 10
       },
       {
         "date": "2026-12-23",
@@ -45,7 +34,7 @@
         "minTemp": 9,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 5,
+        "rainChance": 8,
         "rainMm": 0,
         "maxWindMph": 14
       },
@@ -70,6 +59,17 @@
         "rainChance": 14,
         "rainMm": 0,
         "maxWindMph": 14
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Saturday 26 December",
+        "maxTemp": 8,
+        "minTemp": 4,
+        "summary": "Light rain showers",
+        "symbol": "10",
+        "rainChance": 52,
+        "rainMm": null,
+        "maxWindMph": 15
       }
     ]
   },
