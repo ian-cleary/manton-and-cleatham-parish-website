@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-23T05:26:49.182088Z",
-    "sourceUpdatedAt": "2026-12-23T04:00Z",
+    "asOf": "2026-12-23T05:56:47.708354Z",
+    "sourceUpdatedAt": "2026-12-23T05:00Z",
     "currentTemp": 6,
     "currentSummary": "Partly cloudy",
-    "currentWindMph": 17,
+    "currentWindMph": 16,
     "currentWindDirection": "south-west",
     "sunrise": "08:17",
     "sunset": "15:45",
     "daylight": "7 hours 28 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
@@ -24,7 +24,7 @@
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 8,
-        "rainMm": 0.1,
+        "rainMm": 0,
         "maxWindMph": 15
       },
       {
