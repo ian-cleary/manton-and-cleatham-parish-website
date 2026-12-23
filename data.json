@@ -1,13 +1,13 @@
 {
-  "banner": "banner-wind-night.webp",
+  "banner": "banner-cloud-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-23T21:56:47.085550Z",
-    "sourceUpdatedAt": "2026-12-23T21:00Z",
+    "asOf": "2026-12-23T22:26:48.065643Z",
+    "sourceUpdatedAt": "2026-12-23T22:00Z",
     "currentTemp": 13,
-    "currentSummary": "Cloudy",
-    "currentWindMph": 20,
+    "currentSummary": "Partly cloudy",
+    "currentWindMph": 19,
     "currentWindDirection": "west",
     "sunrise": "08:17",
     "sunset": "15:45",
@@ -25,7 +25,7 @@
         "symbol": "7",
         "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 20
+        "maxWindMph": 17
       },
       {
         "date": "2026-12-24",
@@ -34,7 +34,7 @@
         "minTemp": 11,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 9,
+        "rainChance": 8,
         "rainMm": 0,
         "maxWindMph": 10
       },
@@ -54,9 +54,9 @@
         "label": "Saturday 26 December",
         "maxTemp": 12,
         "minTemp": 4,
-        "summary": "Light rain",
-        "symbol": "12",
-        "rainChance": 86,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 65,
         "rainMm": null,
         "maxWindMph": 16
       },
