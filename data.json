@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-23T09:56:49.390309Z",
-    "sourceUpdatedAt": "2026-12-23T09:00Z",
-    "currentTemp": 7,
+    "asOf": "2026-12-23T10:26:46.960177Z",
+    "sourceUpdatedAt": "2026-12-23T10:00Z",
+    "currentTemp": 8,
     "currentSummary": "Cloudy",
-    "currentWindMph": 14,
+    "currentWindMph": 18,
     "currentWindDirection": "south-west",
     "sunrise": "08:17",
     "sunset": "15:45",
@@ -45,9 +45,9 @@
         "minTemp": 11,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 6,
+        "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 14
+        "maxWindMph": 15
       },
       {
         "date": "2026-12-26",
