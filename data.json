@@ -1,10 +1,10 @@
 {
-  "banner": "banner-cloud-night.webp",
+  "banner": "banner-wind-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-23T20:56:52.030720Z",
-    "sourceUpdatedAt": "2026-12-23T20:00Z",
+    "asOf": "2026-12-23T21:26:48.276095Z",
+    "sourceUpdatedAt": "2026-12-23T21:00Z",
     "currentTemp": 13,
     "currentSummary": "Cloudy",
     "currentWindMph": 16,
@@ -25,7 +25,7 @@
         "symbol": "7",
         "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 18
+        "maxWindMph": 20
       },
       {
         "date": "2026-12-24",
