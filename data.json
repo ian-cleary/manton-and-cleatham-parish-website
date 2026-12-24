@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-24T18:26:48.615252Z",
-    "sourceUpdatedAt": "2026-12-24T17:00Z",
+    "asOf": "2026-12-24T18:56:47.537818Z",
+    "sourceUpdatedAt": "2026-12-24T18:00Z",
     "currentTemp": 13,
     "currentSummary": "Cloudy",
-    "currentWindMph": 18,
+    "currentWindMph": 14,
     "currentWindDirection": "south-west",
     "sunrise": "08:17",
     "sunset": "15:46",
@@ -21,11 +21,11 @@
         "label": "Thursday 24 December",
         "maxTemp": 12,
         "minTemp": 11,
-        "summary": "Cloudy",
-        "symbol": "7",
+        "summary": "Overcast",
+        "symbol": "8",
         "rainChance": 9,
         "rainMm": 0,
-        "maxWindMph": 12
+        "maxWindMph": 14
       },
       {
         "date": "2026-12-25",
@@ -34,7 +34,7 @@
         "minTemp": 11,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 5,
+        "rainChance": 8,
         "rainMm": 0,
         "maxWindMph": 13
       },
@@ -45,9 +45,9 @@
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 24,
-        "rainMm": 0,
-        "maxWindMph": 19
+        "rainChance": 58,
+        "rainMm": null,
+        "maxWindMph": 20
       },
       {
         "date": "2026-12-27",
@@ -58,7 +58,7 @@
         "symbol": "7",
         "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 13
+        "maxWindMph": 14
       },
       {
         "date": "2026-12-28",
@@ -67,7 +67,7 @@
         "minTemp": 6,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 7,
+        "rainChance": 14,
         "rainMm": 0,
         "maxWindMph": 13
       }
