@@ -1,12 +1,12 @@
 {
-  "banner": "banner-christmas-eve.webp",
+  "banner": "banner-christmas-eve-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-24T15:26:47.702476Z",
+    "asOf": "2026-12-24T15:56:48.207692Z",
     "sourceUpdatedAt": "2026-12-24T15:00Z",
     "currentTemp": 12,
-    "currentSummary": "Overcast",
+    "currentSummary": "Cloudy",
     "currentWindMph": 13,
     "currentWindDirection": "south-west",
     "sunrise": "08:17",
