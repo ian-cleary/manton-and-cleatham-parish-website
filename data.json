@@ -3,7 +3,7 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-24T12:56:46.890892Z",
+    "asOf": "2026-12-24T13:26:47.856912Z",
     "sourceUpdatedAt": "2026-12-24T12:00Z",
     "currentTemp": 11,
     "currentSummary": "Cloudy",
