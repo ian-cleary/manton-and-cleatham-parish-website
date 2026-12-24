@@ -1,9 +1,9 @@
 {
-  "banner": "banner-christmas-eve-night.webp",
+  "banner": "banner-christmas-eve.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-24T07:56:51.117804Z",
+    "asOf": "2026-12-24T08:27:04.191486Z",
     "sourceUpdatedAt": "2026-12-24T07:00Z",
     "currentTemp": 10,
     "currentSummary": "Cloudy",
