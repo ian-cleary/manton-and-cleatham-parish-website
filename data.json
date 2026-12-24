@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-24T13:26:47.856912Z",
-    "sourceUpdatedAt": "2026-12-24T12:00Z",
+    "asOf": "2026-12-24T13:56:47.334236Z",
+    "sourceUpdatedAt": "2026-12-24T13:00Z",
     "currentTemp": 11,
     "currentSummary": "Cloudy",
-    "currentWindMph": 11,
+    "currentWindMph": 9,
     "currentWindDirection": "south-west",
     "sunrise": "08:17",
     "sunset": "15:46",
@@ -23,7 +23,7 @@
         "minTemp": 11,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 17,
+        "rainChance": 11,
         "rainMm": 0,
         "maxWindMph": 11
       },
@@ -45,8 +45,8 @@
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 27,
-        "rainMm": 0,
+        "rainChance": 57,
+        "rainMm": null,
         "maxWindMph": 18
       },
       {
@@ -54,11 +54,11 @@
         "label": "Sunday 27 December",
         "maxTemp": 8,
         "minTemp": 7,
-        "summary": "Cloudy",
-        "symbol": "7",
+        "summary": "Partly cloudy",
+        "symbol": "3",
         "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 13
+        "maxWindMph": 14
       },
       {
         "date": "2026-12-28",
@@ -67,7 +67,7 @@
         "minTemp": 7,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 10,
+        "rainChance": 8,
         "rainMm": 0,
         "maxWindMph": 13
       }
