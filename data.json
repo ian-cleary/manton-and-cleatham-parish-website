@@ -1,32 +1,21 @@
 {
-  "banner": "banner-christmas-eve-night.webp",
+  "banner": "banner-christmas-day-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-24T23:56:47.556788Z",
-    "sourceUpdatedAt": "2026-12-24T23:00Z",
+    "asOf": "2026-12-25T00:26:54.450488Z",
+    "sourceUpdatedAt": "2026-12-25T00:00Z",
     "currentTemp": 12,
     "currentSummary": "Cloudy",
-    "currentWindMph": 13,
+    "currentWindMph": 17,
     "currentWindDirection": "south-west",
-    "sunrise": "08:17",
+    "sunrise": "08:18",
     "sunset": "15:46",
     "daylight": "7 hours 28 minutes of daylight",
     "farmingNotes": [
       "No severe weather expected today."
     ],
     "days": [
-      {
-        "date": "2026-12-24",
-        "label": "Thursday 24 December",
-        "maxTemp": 12,
-        "minTemp": 11,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 9,
-        "rainMm": 0,
-        "maxWindMph": 13
-      },
       {
         "date": "2026-12-25",
         "label": "Friday 25 December",
@@ -70,6 +59,17 @@
         "rainChance": 9,
         "rainMm": 0,
         "maxWindMph": 12
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Tuesday 29 December",
+        "maxTemp": 9,
+        "minTemp": 3,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 12,
+        "rainMm": 0,
+        "maxWindMph": 14
       }
     ]
   },
