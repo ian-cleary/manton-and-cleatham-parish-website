@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-25T16:56:46.436854Z",
-    "sourceUpdatedAt": "2026-12-25T16:00Z",
+    "asOf": "2026-12-25T17:26:47.251948Z",
+    "sourceUpdatedAt": "2026-12-25T17:00Z",
     "currentTemp": 12,
     "currentSummary": "Cloudy",
-    "currentWindMph": 11,
+    "currentWindMph": 13,
     "currentWindDirection": "south",
     "sunrise": "08:18",
     "sunset": "15:46",
@@ -34,9 +34,9 @@
         "minTemp": 4,
         "summary": "Light rain",
         "symbol": "12",
-        "rainChance": 95,
+        "rainChance": 96,
         "rainMm": null,
-        "maxWindMph": 22
+        "maxWindMph": 21
       },
       {
         "date": "2026-12-27",
@@ -54,8 +54,8 @@
         "label": "Monday 28 December",
         "maxTemp": 9,
         "minTemp": 6,
-        "summary": "Cloudy",
-        "symbol": "7",
+        "summary": "Partly cloudy",
+        "symbol": "3",
         "rainChance": 6,
         "rainMm": 0,
         "maxWindMph": 12
@@ -65,8 +65,8 @@
         "label": "Tuesday 29 December",
         "maxTemp": 9,
         "minTemp": 4,
-        "summary": "Partly cloudy",
-        "symbol": "3",
+        "summary": "Cloudy",
+        "symbol": "7",
         "rainChance": 9,
         "rainMm": 0,
         "maxWindMph": 13
