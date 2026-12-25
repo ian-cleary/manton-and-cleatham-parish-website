@@ -1,9 +1,9 @@
 {
-  "banner": "banner-christmas-day-night.webp",
+  "banner": "banner-christmas-day.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-25T07:56:48.820066Z",
+    "asOf": "2026-12-25T08:26:48.496581Z",
     "sourceUpdatedAt": "2026-12-25T07:00Z",
     "currentTemp": 11,
     "currentSummary": "Cloudy",
@@ -34,9 +34,9 @@
         "minTemp": 4,
         "summary": "Light rain",
         "symbol": "12",
-        "rainChance": 93,
+        "rainChance": 94,
         "rainMm": null,
-        "maxWindMph": 20
+        "maxWindMph": 21
       },
       {
         "date": "2026-12-27",
@@ -56,7 +56,7 @@
         "minTemp": 6,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 8,
+        "rainChance": 6,
         "rainMm": 0,
         "maxWindMph": 12
       },
@@ -67,7 +67,7 @@
         "minTemp": 4,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 18,
+        "rainChance": 12,
         "rainMm": 0,
         "maxWindMph": 13
       }
