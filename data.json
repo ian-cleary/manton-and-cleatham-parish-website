@@ -1,32 +1,21 @@
 {
-  "banner": "banner-christmas-day-night.webp",
+  "banner": "banner-boxing-day-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-25T23:56:48.716690Z",
-    "sourceUpdatedAt": "2026-12-25T23:00Z",
+    "asOf": "2026-12-26T00:26:50.778043Z",
+    "sourceUpdatedAt": "2026-12-26T00:00Z",
     "currentTemp": 12,
-    "currentSummary": "Cloudy",
-    "currentWindMph": 15,
+    "currentSummary": "Partly cloudy",
+    "currentWindMph": 14,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
-    "sunset": "15:46",
-    "daylight": "7 hours 28 minutes of daylight",
+    "sunset": "15:47",
+    "daylight": "7 hours 29 minutes of daylight",
     "farmingNotes": [
-      "No severe weather expected today."
+      "About 3.4 mm of rain still to come today. Ground will be soft underfoot."
     ],
     "days": [
-      {
-        "date": "2026-12-25",
-        "label": "Friday 25 December",
-        "maxTemp": 13,
-        "minTemp": 11,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 5,
-        "rainMm": 0,
-        "maxWindMph": 16
-      },
       {
         "date": "2026-12-26",
         "label": "Saturday 26 December",
@@ -35,7 +24,7 @@
         "summary": "Light rain",
         "symbol": "12",
         "rainChance": 95,
-        "rainMm": null,
+        "rainMm": 3.4,
         "maxWindMph": 22
       },
       {
@@ -68,6 +57,17 @@
         "summary": "Partly cloudy",
         "symbol": "3",
         "rainChance": 8,
+        "rainMm": 0,
+        "maxWindMph": 13
+      },
+      {
+        "date": "2026-12-30",
+        "label": "Wednesday 30 December",
+        "maxTemp": 6,
+        "minTemp": 2,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 9,
         "rainMm": 0,
         "maxWindMph": 13
       }
