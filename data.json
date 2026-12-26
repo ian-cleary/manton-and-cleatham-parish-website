@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-26T04:56:47.390556Z",
-    "sourceUpdatedAt": "2026-12-26T04:00Z",
+    "asOf": "2026-12-26T05:26:51.064356Z",
+    "sourceUpdatedAt": "2026-12-26T05:00Z",
     "currentTemp": 12,
     "currentSummary": "Cloudy",
-    "currentWindMph": 19,
+    "currentWindMph": 21,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:47",
     "daylight": "7 hours 29 minutes of daylight",
     "farmingNotes": [
-      "About 3.7 mm of rain still to come today. Ground will be soft underfoot."
+      "About 3.5 mm of rain still to come today. Ground will be soft underfoot."
     ],
     "days": [
       {
@@ -24,14 +24,14 @@
         "summary": "Light rain",
         "symbol": "12",
         "rainChance": 97,
-        "rainMm": 3.7,
-        "maxWindMph": 23
+        "rainMm": 3.5,
+        "maxWindMph": 22
       },
       {
         "date": "2026-12-27",
         "label": "Sunday 27 December",
         "maxTemp": 9,
-        "minTemp": 8,
+        "minTemp": 7,
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 7,
@@ -45,7 +45,7 @@
         "minTemp": 6,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 2,
+        "rainChance": 5,
         "rainMm": 0,
         "maxWindMph": 13
       },
@@ -56,7 +56,7 @@
         "minTemp": 4,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 9,
+        "rainChance": 8,
         "rainMm": 0,
         "maxWindMph": 13
       },
@@ -65,10 +65,10 @@
         "label": "Wednesday 30 December",
         "maxTemp": 6,
         "minTemp": 2,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 11,
-        "rainMm": 0,
+        "summary": "Light rain",
+        "symbol": "12",
+        "rainChance": 32,
+        "rainMm": null,
         "maxWindMph": 13
       }
     ]
