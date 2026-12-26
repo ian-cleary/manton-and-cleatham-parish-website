@@ -3,12 +3,12 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-26T18:26:46.364223Z",
-    "sourceUpdatedAt": "2026-12-26T17:00Z",
-    "currentTemp": 6,
-    "currentSummary": "Light rain",
-    "currentWindMph": 15,
-    "currentWindDirection": "west",
+    "asOf": "2026-12-26T18:56:47.026825Z",
+    "sourceUpdatedAt": "2026-12-26T18:00Z",
+    "currentTemp": 5,
+    "currentSummary": "Light rain showers",
+    "currentWindMph": 11,
+    "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:47",
     "daylight": "7 hours 29 minutes of daylight",
@@ -21,10 +21,10 @@
         "label": "Saturday 26 December",
         "maxTemp": 12,
         "minTemp": 4,
-        "summary": "Light rain",
-        "symbol": "12",
+        "summary": "Heavy rain",
+        "symbol": "15",
         "rainChance": 98,
-        "rainMm": 0.3,
+        "rainMm": 0.6,
         "maxWindMph": 26
       },
       {
@@ -43,11 +43,11 @@
         "label": "Monday 28 December",
         "maxTemp": 9,
         "minTemp": 6,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 6,
-        "rainMm": 0,
-        "maxWindMph": 14
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 33,
+        "rainMm": null,
+        "maxWindMph": 15
       },
       {
         "date": "2026-12-29",
@@ -56,20 +56,20 @@
         "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 10,
+        "rainChance": 16,
         "rainMm": 0,
-        "maxWindMph": 12
+        "maxWindMph": 13
       },
       {
         "date": "2026-12-30",
         "label": "Wednesday 30 December",
         "maxTemp": 6,
         "minTemp": 2,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 30,
-        "rainMm": null,
-        "maxWindMph": 14
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 27,
+        "rainMm": 0,
+        "maxWindMph": 15
       }
     ]
   },
