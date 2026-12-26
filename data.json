@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-26T19:26:56.582134Z",
-    "sourceUpdatedAt": "2026-12-26T18:00Z",
+    "asOf": "2026-12-26T19:56:47.200523Z",
+    "sourceUpdatedAt": "2026-12-26T19:00Z",
     "currentTemp": 5,
-    "currentSummary": "Light rain showers",
-    "currentWindMph": 11,
+    "currentSummary": "Partly cloudy",
+    "currentWindMph": 13,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:47",
     "daylight": "7 hours 29 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
@@ -24,7 +24,7 @@
         "summary": "Heavy rain",
         "symbol": "15",
         "rainChance": 98,
-        "rainMm": 0.6,
+        "rainMm": 0,
         "maxWindMph": 26
       },
       {
@@ -34,9 +34,9 @@
         "minTemp": 8,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 9,
+        "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 16
+        "maxWindMph": 15
       },
       {
         "date": "2026-12-28",
@@ -45,9 +45,9 @@
         "minTemp": 6,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 33,
-        "rainMm": null,
-        "maxWindMph": 15
+        "rainChance": 4,
+        "rainMm": 0,
+        "maxWindMph": 14
       },
       {
         "date": "2026-12-29",
@@ -56,7 +56,7 @@
         "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 16,
+        "rainChance": 12,
         "rainMm": 0,
         "maxWindMph": 13
       },
@@ -65,11 +65,11 @@
         "label": "Wednesday 30 December",
         "maxTemp": 6,
         "minTemp": 2,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 27,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 29,
         "rainMm": 0,
-        "maxWindMph": 15
+        "maxWindMph": 14
       }
     ]
   },
