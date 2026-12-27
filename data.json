@@ -3,8 +3,8 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-27T04:56:47.233762Z",
-    "sourceUpdatedAt": "2026-12-27T04:00Z",
+    "asOf": "2026-12-27T05:26:49.309910Z",
+    "sourceUpdatedAt": "2026-12-27T05:00Z",
     "currentTemp": 4,
     "currentSummary": "Clear",
     "currentWindMph": 14,
@@ -13,7 +13,7 @@
     "sunset": "15:48",
     "daylight": "7 hours 29 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
@@ -23,18 +23,18 @@
         "minTemp": 8,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 8,
-        "rainMm": 0.1,
-        "maxWindMph": 17
+        "rainChance": 5,
+        "rainMm": 0,
+        "maxWindMph": 16
       },
       {
         "date": "2026-12-28",
         "label": "Monday 28 December",
         "maxTemp": 9,
         "minTemp": 6,
-        "summary": "Sunny",
-        "symbol": "1",
-        "rainChance": 1,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 4,
         "rainMm": 0,
         "maxWindMph": 15
       },
@@ -45,19 +45,19 @@
         "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 11,
+        "rainChance": 9,
         "rainMm": 0,
         "maxWindMph": 13
       },
       {
         "date": "2026-12-30",
         "label": "Wednesday 30 December",
-        "maxTemp": 6,
+        "maxTemp": 7,
         "minTemp": 2,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 30,
-        "rainMm": null,
+        "rainChance": 9,
+        "rainMm": 0,
         "maxWindMph": 15
       },
       {
@@ -65,10 +65,10 @@
         "label": "Thursday 31 December",
         "maxTemp": 5,
         "minTemp": 1,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 9,
-        "rainMm": 0,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 30,
+        "rainMm": null,
         "maxWindMph": 11
       }
     ]
