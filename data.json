@@ -1,14 +1,14 @@
 {
-  "banner": "banner-cloud-night.webp",
+  "banner": "banner-winter-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-27T00:26:50.313890Z",
-    "sourceUpdatedAt": "2026-12-26T23:00Z",
+    "asOf": "2026-12-27T00:56:47.037208Z",
+    "sourceUpdatedAt": "2026-12-27T00:00Z",
     "currentTemp": 5,
-    "currentSummary": "Light rain showers",
-    "currentWindMph": 13,
-    "currentWindDirection": "south-west",
+    "currentSummary": "Clear",
+    "currentWindMph": 15,
+    "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:48",
     "daylight": "7 hours 29 minutes of daylight",
@@ -24,7 +24,7 @@
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 9,
-        "rainMm": 0.2,
+        "rainMm": 0.1,
         "maxWindMph": 16
       },
       {
