@@ -3,7 +3,7 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-27T20:56:49.421631Z",
+    "asOf": "2026-12-27T21:26:48.717235Z",
     "sourceUpdatedAt": "2026-12-27T20:00Z",
     "currentTemp": 10,
     "currentSummary": "Overcast",
@@ -25,7 +25,7 @@
         "symbol": "7",
         "rainChance": 5,
         "rainMm": 0.1,
-        "maxWindMph": 16
+        "maxWindMph": 15
       },
       {
         "date": "2026-12-28",
