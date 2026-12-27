@@ -3,8 +3,8 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-27T14:56:46.443562Z",
-    "sourceUpdatedAt": "2026-12-27T14:00Z",
+    "asOf": "2026-12-27T15:26:49.287968Z",
+    "sourceUpdatedAt": "2026-12-27T15:00Z",
     "currentTemp": 8,
     "currentSummary": "Cloudy",
     "currentWindMph": 13,
@@ -19,7 +19,7 @@
       {
         "date": "2026-12-27",
         "label": "Sunday 27 December",
-        "maxTemp": 9,
+        "maxTemp": 8,
         "minTemp": 8,
         "summary": "Cloudy",
         "symbol": "7",
