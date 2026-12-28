@@ -1,12 +1,12 @@
 {
-  "banner": "banner-cloud-night.webp",
+  "banner": "banner-winter-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-28T01:26:48.710374Z",
-    "sourceUpdatedAt": "2026-12-28T00:00Z",
+    "asOf": "2026-12-28T01:56:48.187473Z",
+    "sourceUpdatedAt": "2026-12-28T01:00Z",
     "currentTemp": 10,
-    "currentSummary": "Light rain",
+    "currentSummary": "Cloudy",
     "currentWindMph": 16,
     "currentWindDirection": "west",
     "sunrise": "08:18",
@@ -21,9 +21,9 @@
         "label": "Monday 28 December",
         "maxTemp": 9,
         "minTemp": 5,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 4,
+        "summary": "Sunny",
+        "symbol": "1",
+        "rainChance": 11,
         "rainMm": 0.1,
         "maxWindMph": 15
       },
@@ -45,9 +45,9 @@
         "minTemp": 3,
         "summary": "Sunny",
         "symbol": "1",
-        "rainChance": 3,
+        "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 15
+        "maxWindMph": 14
       },
       {
         "date": "2026-12-31",
@@ -56,7 +56,7 @@
         "minTemp": 1,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 9,
+        "rainChance": 7,
         "rainMm": 0,
         "maxWindMph": 12
       },
@@ -65,9 +65,9 @@
         "label": "Friday 1 January",
         "maxTemp": 5,
         "minTemp": 1,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 10,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 15,
         "rainMm": 0,
         "maxWindMph": 11
       }
