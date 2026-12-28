@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-28T08:26:48.714657Z",
-    "sourceUpdatedAt": "2026-12-28T07:00Z",
+    "asOf": "2026-12-28T08:56:45.990238Z",
+    "sourceUpdatedAt": "2026-12-28T08:00Z",
     "currentTemp": 9,
-    "currentSummary": "Partly cloudy",
-    "currentWindMph": 19,
+    "currentSummary": "Cloudy",
+    "currentWindMph": 13,
     "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:49",
@@ -23,9 +23,9 @@
         "minTemp": 6,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 5,
+        "rainChance": 7,
         "rainMm": 0,
-        "maxWindMph": 14
+        "maxWindMph": 15
       },
       {
         "date": "2026-12-29",
@@ -34,7 +34,7 @@
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 11,
+        "rainChance": 16,
         "rainMm": 0,
         "maxWindMph": 13
       },
@@ -45,18 +45,18 @@
         "minTemp": 2,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 3,
+        "rainChance": 7,
         "rainMm": 0,
         "maxWindMph": 13
       },
       {
         "date": "2026-12-31",
         "label": "Thursday 31 December",
-        "maxTemp": 4,
+        "maxTemp": 5,
         "minTemp": 1,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 10,
+        "rainChance": 11,
         "rainMm": 0,
         "maxWindMph": 12
       },
@@ -65,10 +65,10 @@
         "label": "Friday 1 January",
         "maxTemp": 4,
         "minTemp": 1,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 25,
-        "rainMm": 0,
+        "summary": "Light rain",
+        "symbol": "12",
+        "rainChance": 52,
+        "rainMm": null,
         "maxWindMph": 12
       }
     ]
