@@ -1,9 +1,9 @@
 {
-  "banner": "banner-cloud-night.webp",
+  "banner": "banner-cloud.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-28T07:56:49.011578Z",
+    "asOf": "2026-12-28T08:26:48.714657Z",
     "sourceUpdatedAt": "2026-12-28T07:00Z",
     "currentTemp": 9,
     "currentSummary": "Partly cloudy",
