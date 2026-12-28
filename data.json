@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-28T07:26:48.437996Z",
+    "asOf": "2026-12-28T07:47:22.477233Z",
     "sourceUpdatedAt": "2026-12-28T07:00Z",
     "currentTemp": 9,
-    "currentSummary": "Overcast",
-    "currentWindMph": 16,
+    "currentSummary": "Partly cloudy",
+    "currentWindMph": 19,
     "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:49",
@@ -78,7 +78,7 @@
       "id": 1,
       "category": "news",
       "archived": false,
-      "checkedAt": "21 December 2026",
+      "checkedAt": "28 December 2026",
       "deadline": "2027-03-01",
       "statusLabel": "Action needed",
       "title": "Social housing register: apply again before 1 March 2027",
@@ -117,7 +117,7 @@
       "id": 4,
       "category": "news",
       "archived": false,
-      "checkedAt": "21 December 2026",
+      "checkedAt": "28 December 2026",
       "deadline": "2027-08-09",
       "statusLabel": "Coming in 2027",
       "title": "New Local Plan: comment again in summer 2027",
@@ -169,7 +169,7 @@
       "id": 7,
       "category": "planning",
       "archived": false,
-      "checkedAt": "21 December 2026",
+      "checkedAt": "28 December 2026",
       "deadline": null,
       "statusLabel": "Decided 17 Dec 2026",
       "title": "PA/2026/1297: farm reservoir, New Cleatham House Farm",
@@ -182,7 +182,7 @@
       "id": 8,
       "category": "planning",
       "archived": false,
-      "checkedAt": "21 December 2026",
+      "checkedAt": "28 December 2026",
       "deadline": null,
       "statusLabel": "Awaiting decision",
       "title": "PA/2025/1174: car park, Manton Quarry",
@@ -208,7 +208,7 @@
       "id": 10,
       "category": "planning",
       "archived": false,
-      "checkedAt": "21 December 2026",
+      "checkedAt": "28 December 2026",
       "deadline": null,
       "statusLabel": "Pre-application",
       "title": "EN0610001: H2East hydrogen pipeline",
@@ -234,7 +234,7 @@
       "id": 12,
       "category": "transport",
       "archived": false,
-      "checkedAt": "21 December 2026",
+      "checkedAt": "28 December 2026",
       "deadline": "2027-03-09",
       "statusLabel": "Booked road closure",
       "title": "Road into Manton from the B1398: booked closure, 8 to 9 March 2027",
@@ -242,23 +242,26 @@
       "detail": "Booked dates can change. Signs on the road come first. Check again nearer the time.",
       "sourceName": "Street Manager record via isitclosed.co.uk",
       "sourceUrl": "http://isitclosed.co.uk/works/bc411001wh9r6r9m-01"
+    },
+    {
+      "id": 14,
+      "category": "transport",
+      "archived": false,
+      "checkedAt": "28 December 2026",
+      "deadline": "2027-01-02",
+      "statusLabel": "Festive hours",
+      "title": "Connect2 bus: no service on 1 January",
+      "summary": "Connect2 runs 8am to 6pm on 29, 30 and 31 December 2026. There is no service on Friday 1 January 2027. Normal services resume on Saturday 2 January 2027.",
+      "detail": "Adult single fares start from £2.50 and are capped at £3 per journey. Book in the Connect2 app or ring the call centre on 01724 297777.",
+      "sourceName": "North Lincolnshire Council, 23 December 2026",
+      "sourceUrl": "https://www.northlincs.gov.uk/news/connect2-plan-your-journeys-over-christmas-and-new-year/"
     }
   ],
   "bins": {
-    "checkedAt": "21 December 2026",
+    "checkedAt": "28 December 2026",
     "sourceName": "North Lincolnshire Council bin collection dates",
     "sourceUrl": "https://www.northlincs.gov.uk/bins-waste-and-recycling/bin-and-box-collection-dates/",
     "collections": [
-      {
-        "label": "Manton village",
-        "date": "2026-12-23",
-        "bins": "General waste and brown garden and food waste"
-      },
-      {
-        "label": "Parts of Cleatham",
-        "date": "2026-12-24",
-        "bins": "General waste and brown garden and food waste"
-      },
       {
         "label": "Manton village",
         "date": "2026-12-30",
@@ -288,6 +291,16 @@
         "label": "Parts of Cleatham",
         "date": "2027-01-15",
         "bins": "Recycling and brown garden and food waste"
+      },
+      {
+        "label": "Manton village",
+        "date": "2027-01-21",
+        "bins": "General waste and brown garden and food waste"
+      },
+      {
+        "label": "Parts of Cleatham",
+        "date": "2027-01-22",
+        "bins": "General waste and brown garden and food waste"
       }
     ]
   }
