@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-28T19:26:48.959347Z",
-    "sourceUpdatedAt": "2026-12-28T18:00Z",
+    "asOf": "2026-12-28T19:56:47.607345Z",
+    "sourceUpdatedAt": "2026-12-28T19:00Z",
     "currentTemp": 8,
-    "currentSummary": "Overcast",
-    "currentWindMph": 13,
+    "currentSummary": "Cloudy",
+    "currentWindMph": 11,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:49",
     "daylight": "7 hours 30 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
@@ -24,7 +24,7 @@
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 5,
-        "rainMm": 0.4,
+        "rainMm": 0,
         "maxWindMph": 15
       },
       {
@@ -34,18 +34,18 @@
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 55,
-        "rainMm": null,
-        "maxWindMph": 14
+        "rainChance": 15,
+        "rainMm": 0,
+        "maxWindMph": 13
       },
       {
         "date": "2026-12-30",
         "label": "Wednesday 30 December",
         "maxTemp": 6,
         "minTemp": 2,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 9,
+        "summary": "Sunny",
+        "symbol": "1",
+        "rainChance": 3,
         "rainMm": 0,
         "maxWindMph": 13
       },
@@ -54,9 +54,9 @@
         "label": "Thursday 31 December",
         "maxTemp": 5,
         "minTemp": 1,
-        "summary": "Light rain",
-        "symbol": "12",
-        "rainChance": 44,
+        "summary": "Light rain showers",
+        "symbol": "10",
+        "rainChance": 37,
         "rainMm": null,
         "maxWindMph": 13
       },
@@ -64,12 +64,12 @@
         "date": "2027-01-01",
         "label": "Friday 1 January",
         "maxTemp": 4,
-        "minTemp": 1,
-        "summary": "Heavy rain",
-        "symbol": "15",
-        "rainChance": 83,
+        "minTemp": 0,
+        "summary": "Light rain",
+        "symbol": "12",
+        "rainChance": 53,
         "rainMm": null,
-        "maxWindMph": 12
+        "maxWindMph": 10
       }
     ]
   },
