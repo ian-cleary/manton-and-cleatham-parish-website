@@ -3,29 +3,29 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-28T06:26:47.250391Z",
-    "sourceUpdatedAt": "2026-12-28T05:00Z",
+    "asOf": "2026-12-28T06:56:51.217557Z",
+    "sourceUpdatedAt": "2026-12-28T06:00Z",
     "currentTemp": 9,
     "currentSummary": "Partly cloudy",
-    "currentWindMph": 11,
+    "currentWindMph": 14,
     "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:49",
     "daylight": "7 hours 30 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
         "date": "2026-12-28",
         "label": "Monday 28 December",
         "maxTemp": 9,
-        "minTemp": 5,
+        "minTemp": 6,
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 8,
-        "rainMm": 0.1,
-        "maxWindMph": 16
+        "rainMm": 0,
+        "maxWindMph": 15
       },
       {
         "date": "2026-12-29",
@@ -34,7 +34,7 @@
         "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 9,
+        "rainChance": 11,
         "rainMm": 0,
         "maxWindMph": 14
       },
@@ -42,10 +42,10 @@
         "date": "2026-12-30",
         "label": "Wednesday 30 December",
         "maxTemp": 6,
-        "minTemp": 3,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 5,
+        "minTemp": 2,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 3,
         "rainMm": 0,
         "maxWindMph": 14
       },
@@ -56,7 +56,7 @@
         "minTemp": 1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 9,
+        "rainChance": 13,
         "rainMm": 0,
         "maxWindMph": 11
       },
@@ -67,9 +67,9 @@
         "minTemp": 1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 35,
+        "rainChance": 39,
         "rainMm": null,
-        "maxWindMph": 11
+        "maxWindMph": 12
       }
     ]
   },
