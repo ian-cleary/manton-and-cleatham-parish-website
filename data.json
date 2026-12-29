@@ -1,30 +1,30 @@
 {
-  "banner": "banner-rain-night.webp",
+  "banner": "banner-cloud-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-29T23:26:49.446842Z",
-    "sourceUpdatedAt": "2026-12-29T22:00Z",
+    "asOf": "2026-12-29T23:56:47.558525Z",
+    "sourceUpdatedAt": "2026-12-29T23:00Z",
     "currentTemp": 9,
-    "currentSummary": "Heavy rain",
-    "currentWindMph": 18,
+    "currentSummary": "Cloudy",
+    "currentWindMph": 15,
     "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:50",
     "daylight": "7 hours 31 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
         "date": "2026-12-29",
         "label": "Tuesday 29 December",
         "maxTemp": 10,
-        "minTemp": 4,
+        "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 8,
-        "rainMm": 0.8,
+        "rainMm": 0,
         "maxWindMph": 16
       },
       {
@@ -34,7 +34,7 @@
         "minTemp": 2,
         "summary": "Sunny",
         "symbol": "1",
-        "rainChance": 3,
+        "rainChance": 2,
         "rainMm": 0,
         "maxWindMph": 14
       },
@@ -43,11 +43,11 @@
         "label": "Thursday 31 December",
         "maxTemp": 5,
         "minTemp": 0,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 10,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 17,
         "rainMm": 0,
-        "maxWindMph": 14
+        "maxWindMph": 16
       },
       {
         "date": "2027-01-01",
