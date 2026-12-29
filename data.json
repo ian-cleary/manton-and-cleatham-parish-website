@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-29T13:26:48.583025Z",
-    "sourceUpdatedAt": "2026-12-29T12:00Z",
-    "currentTemp": 9,
-    "currentSummary": "Cloudy",
-    "currentWindMph": 17,
+    "asOf": "2026-12-29T13:56:47.050024Z",
+    "sourceUpdatedAt": "2026-12-29T13:00Z",
+    "currentTemp": 10,
+    "currentSummary": "Overcast",
+    "currentWindMph": 18,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:50",
     "daylight": "7 hours 31 minutes of daylight",
     "farmingNotes": [
-      "About 6.5 mm of rain still to come today. Ground will be soft underfoot."
+      "About 6.6 mm of rain still to come today. Ground will be soft underfoot."
     ],
     "days": [
       {
@@ -23,8 +23,8 @@
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 11,
-        "rainMm": 6.5,
+        "rainChance": 12,
+        "rainMm": 6.6,
         "maxWindMph": 16
       },
       {
@@ -34,7 +34,7 @@
         "minTemp": 2,
         "summary": "Sunny",
         "symbol": "1",
-        "rainChance": 8,
+        "rainChance": 7,
         "rainMm": 0,
         "maxWindMph": 14
       },
@@ -45,7 +45,7 @@
         "minTemp": 1,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 41,
+        "rainChance": 34,
         "rainMm": null,
         "maxWindMph": 14
       },
@@ -54,10 +54,10 @@
         "label": "Friday 1 January",
         "maxTemp": 4,
         "minTemp": 0,
-        "summary": "Light rain",
-        "symbol": "12",
-        "rainChance": 39,
-        "rainMm": null,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 16,
+        "rainMm": 0,
         "maxWindMph": 9
       },
       {
