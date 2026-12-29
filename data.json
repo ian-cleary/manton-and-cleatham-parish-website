@@ -1,39 +1,39 @@
 {
-  "banner": "banner-cloud-night.webp",
+  "banner": "banner-rain-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-29T06:26:46.974535Z",
-    "sourceUpdatedAt": "2026-12-29T05:00Z",
+    "asOf": "2026-12-29T06:56:50.418935Z",
+    "sourceUpdatedAt": "2026-12-29T06:00Z",
     "currentTemp": 8,
-    "currentSummary": "Drizzle",
-    "currentWindMph": 15,
+    "currentSummary": "Heavy rain",
+    "currentWindMph": 14,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:50",
     "daylight": "7 hours 31 minutes of daylight",
     "farmingNotes": [
-      "About 5.3 mm of rain still to come today. Ground will be soft underfoot."
+      "About 5.1 mm of rain still to come today. Ground will be soft underfoot."
     ],
     "days": [
       {
         "date": "2026-12-29",
         "label": "Tuesday 29 December",
-        "maxTemp": 9,
+        "maxTemp": 10,
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 48,
-        "rainMm": 5.3,
+        "rainChance": 16,
+        "rainMm": 5.1,
         "maxWindMph": 13
       },
       {
         "date": "2026-12-30",
         "label": "Wednesday 30 December",
         "maxTemp": 6,
-        "minTemp": 3,
-        "summary": "Sunny",
-        "symbol": "1",
+        "minTemp": 2,
+        "summary": "Partly cloudy",
+        "symbol": "3",
         "rainChance": 4,
         "rainMm": 0,
         "maxWindMph": 15
@@ -45,7 +45,7 @@
         "minTemp": 1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 35,
+        "rainChance": 30,
         "rainMm": null,
         "maxWindMph": 13
       },
@@ -54,11 +54,11 @@
         "label": "Friday 1 January",
         "maxTemp": 4,
         "minTemp": 0,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 23,
-        "rainMm": 0,
-        "maxWindMph": 10
+        "summary": "Light rain",
+        "symbol": "12",
+        "rainChance": 58,
+        "rainMm": null,
+        "maxWindMph": 11
       },
       {
         "date": "2027-01-02",
@@ -67,7 +67,7 @@
         "minTemp": 0,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 6,
+        "rainChance": 4,
         "rainMm": 0,
         "maxWindMph": 10
       }
