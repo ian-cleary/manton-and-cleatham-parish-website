@@ -3,7 +3,7 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-29T21:56:46.681694Z",
+    "asOf": "2026-12-29T22:26:49.039139Z",
     "sourceUpdatedAt": "2026-12-29T21:00Z",
     "currentTemp": 9,
     "currentSummary": "Light rain",
@@ -45,7 +45,7 @@
         "minTemp": 0,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 11,
+        "rainChance": 10,
         "rainMm": 0,
         "maxWindMph": 14
       },
@@ -56,7 +56,7 @@
         "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 7,
+        "rainChance": 6,
         "rainMm": 0,
         "maxWindMph": 7
       },
@@ -65,8 +65,8 @@
         "label": "Saturday 2 January",
         "maxTemp": 4,
         "minTemp": -1,
-        "summary": "Partly cloudy",
-        "symbol": "3",
+        "summary": "Sunny",
+        "symbol": "1",
         "rainChance": 4,
         "rainMm": 0,
         "maxWindMph": 9
