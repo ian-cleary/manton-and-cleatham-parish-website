@@ -1,9 +1,9 @@
 {
-  "banner": "banner-cloud-night.webp",
+  "banner": "banner-cloud.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-29T07:56:48.849755Z",
+    "asOf": "2026-12-29T08:26:48.686614Z",
     "sourceUpdatedAt": "2026-12-29T07:00Z",
     "currentTemp": 8,
     "currentSummary": "Light rain",
@@ -23,7 +23,7 @@
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 15,
+        "rainChance": 34,
         "rainMm": 5.0,
         "maxWindMph": 13
       },
@@ -34,7 +34,7 @@
         "minTemp": 2,
         "summary": "Sunny",
         "symbol": "1",
-        "rainChance": 5,
+        "rainChance": 8,
         "rainMm": 0,
         "maxWindMph": 14
       },
@@ -45,25 +45,25 @@
         "minTemp": 1,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 9,
+        "rainChance": 11,
         "rainMm": 0,
-        "maxWindMph": 12
+        "maxWindMph": 14
       },
       {
         "date": "2027-01-01",
         "label": "Friday 1 January",
         "maxTemp": 4,
-        "minTemp": -1,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 56,
+        "minTemp": 0,
+        "summary": "Light rain",
+        "symbol": "12",
+        "rainChance": 50,
         "rainMm": null,
         "maxWindMph": 9
       },
       {
         "date": "2027-01-02",
         "label": "Saturday 2 January",
-        "maxTemp": 3,
+        "maxTemp": 4,
         "minTemp": -1,
         "summary": "Partly cloudy",
         "symbol": "3",
