@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-29T04:56:46.139077Z",
-    "sourceUpdatedAt": "2026-12-29T04:00Z",
+    "asOf": "2026-12-29T05:26:47.258355Z",
+    "sourceUpdatedAt": "2026-12-29T05:00Z",
     "currentTemp": 8,
-    "currentSummary": "Overcast",
-    "currentWindMph": 12,
+    "currentSummary": "Drizzle",
+    "currentWindMph": 14,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:50",
     "daylight": "7 hours 31 minutes of daylight",
     "farmingNotes": [
-      "About 5.2 mm of rain still to come today. Ground will be soft underfoot."
+      "About 5.3 mm of rain still to come today. Ground will be soft underfoot."
     ],
     "days": [
       {
@@ -23,18 +23,18 @@
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 50,
-        "rainMm": 5.2,
+        "rainChance": 48,
+        "rainMm": 5.3,
         "maxWindMph": 13
       },
       {
         "date": "2026-12-30",
         "label": "Wednesday 30 December",
         "maxTemp": 6,
-        "minTemp": 2,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 7,
+        "minTemp": 3,
+        "summary": "Sunny",
+        "symbol": "1",
+        "rainChance": 4,
         "rainMm": 0,
         "maxWindMph": 15
       },
@@ -43,9 +43,9 @@
         "label": "Thursday 31 December",
         "maxTemp": 5,
         "minTemp": 1,
-        "summary": "Light rain showers",
-        "symbol": "10",
-        "rainChance": 34,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 35,
         "rainMm": null,
         "maxWindMph": 13
       },
@@ -53,10 +53,10 @@
         "date": "2027-01-01",
         "label": "Friday 1 January",
         "maxTemp": 4,
-        "minTemp": 1,
+        "minTemp": 0,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 22,
+        "rainChance": 23,
         "rainMm": 0,
         "maxWindMph": 10
       },
@@ -65,11 +65,11 @@
         "label": "Saturday 2 January",
         "maxTemp": 4,
         "minTemp": 0,
-        "summary": "Sunny",
-        "symbol": "1",
-        "rainChance": 5,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 6,
         "rainMm": 0,
-        "maxWindMph": 9
+        "maxWindMph": 10
       }
     ]
   },
