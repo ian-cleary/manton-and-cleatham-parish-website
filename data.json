@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-29T01:26:45.637583Z",
-    "sourceUpdatedAt": "2026-12-29T00:00Z",
+    "asOf": "2026-12-29T01:56:47.638897Z",
+    "sourceUpdatedAt": "2026-12-29T01:00Z",
     "currentTemp": 8,
-    "currentSummary": "Cloudy",
-    "currentWindMph": 16,
+    "currentSummary": "Light rain showers",
+    "currentWindMph": 19,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:50",
     "daylight": "7 hours 31 minutes of daylight",
     "farmingNotes": [
-      "About 5.2 mm of rain still to come today. Ground will be soft underfoot."
+      "About 5.4 mm of rain still to come today. Ground will be soft underfoot."
     ],
     "days": [
       {
@@ -24,7 +24,7 @@
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 48,
-        "rainMm": 5.2,
+        "rainMm": 5.4,
         "maxWindMph": 14
       },
       {
