@@ -1,9 +1,9 @@
 {
-  "banner": "banner-winter-night.webp",
+  "banner": "banner-cloud.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-30T07:56:48.369826Z",
+    "asOf": "2026-12-30T08:26:47.811596Z",
     "sourceUpdatedAt": "2026-12-30T07:00Z",
     "currentTemp": 5,
     "currentSummary": "Partly cloudy",
@@ -23,7 +23,7 @@
         "minTemp": 2,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 6,
+        "rainChance": 27,
         "rainMm": 0,
         "maxWindMph": 13
       },
@@ -32,9 +32,9 @@
         "label": "Thursday 31 December",
         "maxTemp": 5,
         "minTemp": 0,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 37,
+        "summary": "Light rain",
+        "symbol": "12",
+        "rainChance": 60,
         "rainMm": null,
         "maxWindMph": 14
       },
@@ -45,7 +45,7 @@
         "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 3,
+        "rainChance": 5,
         "rainMm": 0,
         "maxWindMph": 7
       },
@@ -54,9 +54,9 @@
         "label": "Saturday 2 January",
         "maxTemp": 3,
         "minTemp": -1,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 5,
+        "summary": "Sunny",
+        "symbol": "1",
+        "rainChance": 6,
         "rainMm": 0,
         "maxWindMph": 10
       },
@@ -67,7 +67,7 @@
         "minTemp": -2,
         "summary": "Sunny",
         "symbol": "1",
-        "rainChance": 3,
+        "rainChance": 4,
         "rainMm": 0,
         "maxWindMph": 9
       }
