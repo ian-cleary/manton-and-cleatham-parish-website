@@ -3,17 +3,17 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-30T13:26:47.544837Z",
-    "sourceUpdatedAt": "2026-12-30T12:00Z",
-    "currentTemp": 6,
+    "asOf": "2026-12-30T13:56:46.989688Z",
+    "sourceUpdatedAt": "2026-12-30T13:00Z",
+    "currentTemp": 7,
     "currentSummary": "Sunny",
-    "currentWindMph": 15,
+    "currentWindMph": 16,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:50",
     "daylight": "7 hours 32 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
@@ -24,7 +24,7 @@
         "summary": "Partly cloudy",
         "symbol": "3",
         "rainChance": 4,
-        "rainMm": 0.1,
+        "rainMm": 0,
         "maxWindMph": 17
       },
       {
@@ -34,9 +34,9 @@
         "minTemp": 0,
         "summary": "Light rain showers",
         "symbol": "10",
-        "rainChance": 67,
+        "rainChance": 48,
         "rainMm": null,
-        "maxWindMph": 13
+        "maxWindMph": 14
       },
       {
         "date": "2027-01-01",
@@ -45,7 +45,7 @@
         "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 4,
+        "rainChance": 7,
         "rainMm": 0,
         "maxWindMph": 7
       },
@@ -64,7 +64,7 @@
         "date": "2027-01-03",
         "label": "Sunday 3 January",
         "maxTemp": 4,
-        "minTemp": -2,
+        "minTemp": -1,
         "summary": "Sunny",
         "symbol": "1",
         "rainChance": 4,
