@@ -3,9 +3,9 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-30T16:56:47.904099Z",
-    "sourceUpdatedAt": "2026-12-30T16:00Z",
-    "currentTemp": 6,
+    "asOf": "2026-12-30T17:26:48.629958Z",
+    "sourceUpdatedAt": "2026-12-30T17:00Z",
+    "currentTemp": 5,
     "currentSummary": "Clear",
     "currentWindMph": 14,
     "currentWindDirection": "south-west",
@@ -13,7 +13,7 @@
     "sunset": "15:50",
     "daylight": "7 hours 32 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today."
+      "No severe weather expected today."
     ],
     "days": [
       {
@@ -23,20 +23,20 @@
         "minTemp": 2,
         "summary": "Sunny",
         "symbol": "1",
-        "rainChance": 0,
-        "rainMm": 0.1,
+        "rainChance": 1,
+        "rainMm": 0.0,
         "maxWindMph": 17
       },
       {
         "date": "2026-12-31",
         "label": "Thursday 31 December",
-        "maxTemp": 4,
+        "maxTemp": 5,
         "minTemp": 0,
         "summary": "Light rain showers",
         "symbol": "10",
-        "rainChance": 77,
+        "rainChance": 45,
         "rainMm": null,
-        "maxWindMph": 15
+        "maxWindMph": 14
       },
       {
         "date": "2027-01-01",
@@ -45,7 +45,7 @@
         "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 6,
+        "rainChance": 5,
         "rainMm": 0,
         "maxWindMph": 7
       },
@@ -54,8 +54,8 @@
         "label": "Saturday 2 January",
         "maxTemp": 4,
         "minTemp": -1,
-        "summary": "Sunny",
-        "symbol": "1",
+        "summary": "Cloudy",
+        "symbol": "7",
         "rainChance": 5,
         "rainMm": 0,
         "maxWindMph": 10
@@ -64,12 +64,12 @@
         "date": "2027-01-03",
         "label": "Sunday 3 January",
         "maxTemp": 4,
-        "minTemp": -1,
+        "minTemp": -2,
         "summary": "Sunny",
         "symbol": "1",
-        "rainChance": 4,
+        "rainChance": 5,
         "rainMm": 0,
-        "maxWindMph": 9
+        "maxWindMph": 8
       }
     ]
   },
