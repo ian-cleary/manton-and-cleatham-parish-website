@@ -1,13 +1,13 @@
 {
-  "banner": "banner-winter-sun.webp",
+  "banner": "banner-winter-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-30T15:26:48.412009Z",
+    "asOf": "2026-12-30T15:56:47.277958Z",
     "sourceUpdatedAt": "2026-12-30T15:00Z",
-    "currentTemp": 7,
-    "currentSummary": "Sunny",
-    "currentWindMph": 16,
+    "currentTemp": 6,
+    "currentSummary": "Clear",
+    "currentWindMph": 14,
     "currentWindDirection": "south-west",
     "sunrise": "08:18",
     "sunset": "15:50",
