@@ -3,9 +3,9 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-31T09:26:47.477141Z",
+    "asOf": "2026-12-31T09:56:47.471833Z",
     "sourceUpdatedAt": "2026-12-31T09:00Z",
-    "currentTemp": 3,
+    "currentTemp": 4,
     "currentSummary": "Cloudy",
     "currentWindMph": 16,
     "currentWindDirection": "west",
