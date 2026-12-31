@@ -76,6 +76,18 @@
   },
   "items": [
     {
+      "id": 15,
+      "category": "news",
+      "title": "Recycling figures from the council",
+      "summary": "North Lincolnshire Council has published figures for the first seven months since the bin changes in April. Between April and October, dry recycling collected across North Lincolnshire was up 27% on the same months last year, food and garden waste up 34%, and residual rubbish down 8%.",
+      "detail": "These are the council's collected tonnages for the whole of North Lincolnshire, not figures for Manton and Cleatham alone.",
+      "statusLabel": "For information",
+      "checkedAt": "31 December 2026",
+      "sourceName": "North Lincolnshire Council",
+      "sourceUrl": "https://www.northlincs.gov.uk/news/north-lincolnshire-residents-recycling-a-third-more-and-throwing-away-thousands-of-tonnes-less/",
+      "archived": false
+    },
+    {
       "id": 1,
       "category": "news",
       "archived": false,
