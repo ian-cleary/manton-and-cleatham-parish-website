@@ -1,13 +1,13 @@
 {
-  "banner": "banner-new-year-eve.webp",
+  "banner": "banner-new-year-eve-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-31T15:26:50.812459Z",
+    "asOf": "2026-12-31T15:56:48.156282Z",
     "sourceUpdatedAt": "2026-12-31T15:00Z",
     "currentTemp": 5,
     "currentSummary": "Cloudy",
-    "currentWindMph": 11,
+    "currentWindMph": 12,
     "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:52",
