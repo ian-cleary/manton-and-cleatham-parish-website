@@ -3,9 +3,9 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-31T18:56:46.331875Z",
-    "sourceUpdatedAt": "2026-12-31T18:00Z",
-    "currentTemp": 4,
+    "asOf": "2026-12-31T19:26:47.393188Z",
+    "sourceUpdatedAt": "2026-12-31T19:00Z",
+    "currentTemp": 5,
     "currentSummary": "Cloudy",
     "currentWindMph": 13,
     "currentWindDirection": "west",
@@ -21,18 +21,18 @@
         "date": "2026-12-31",
         "label": "Thursday 31 December",
         "maxTemp": 6,
-        "minTemp": 0,
+        "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 4,
-        "rainMm": 0.2,
+        "rainMm": 0.1,
         "maxWindMph": 16
       },
       {
         "date": "2027-01-01",
         "label": "Friday 1 January",
-        "maxTemp": 3,
-        "minTemp": 0,
+        "maxTemp": 2,
+        "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 4,
@@ -44,10 +44,10 @@
         "label": "Saturday 2 January",
         "maxTemp": 3,
         "minTemp": -2,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 31,
-        "rainMm": null,
+        "summary": "Partly cloudy",
+        "symbol": "3",
+        "rainChance": 5,
+        "rainMm": 0,
         "maxWindMph": 10
       },
       {
@@ -64,13 +64,13 @@
       {
         "date": "2027-01-04",
         "label": "Monday 4 January",
-        "maxTemp": 3,
+        "maxTemp": 2,
         "minTemp": 0,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 4,
+        "rainChance": 2,
         "rainMm": 0,
-        "maxWindMph": 11
+        "maxWindMph": 13
       }
     ]
   },
