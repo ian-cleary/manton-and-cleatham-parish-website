@@ -1,9 +1,9 @@
 {
-  "banner": "banner-new-year-eve-night.webp",
+  "banner": "banner-new-year-eve.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2026-12-31T07:56:46.920742Z",
+    "asOf": "2026-12-31T08:26:46.339526Z",
     "sourceUpdatedAt": "2026-12-31T07:00Z",
     "currentTemp": 3,
     "currentSummary": "Cloudy",
@@ -24,9 +24,9 @@
         "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 47,
+        "rainChance": 15,
         "rainMm": 0.2,
-        "maxWindMph": 15
+        "maxWindMph": 16
       },
       {
         "date": "2027-01-01",
