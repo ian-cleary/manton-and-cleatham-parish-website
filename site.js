@@ -10,8 +10,9 @@ const safeUrl=u=>{try{const x=new URL(String(u));return x.protocol==='https:'?x.
 const fmtDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 function itemCard(it){
   const date=it.deadline?`<p><strong>${it.archived?'Deadline was':'Date'}: ${fmtDate(it.deadline)}</strong></p>`:'';
-  const u=safeUrl(it.sourceUrl);const src=u?`<a href="${esc(u)}" rel="noopener noreferrer">${esc(it.sourceName)}</a>`:esc(it.sourceName);
-  return `<article class="card">${it.archived?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">Source: ${src} · checked ${esc(it.checkedAt)}</p></article>`;
+  const link=(name,url)=>{const u=safeUrl(url);return u?`<a href="${esc(u)}" rel="noopener noreferrer">${esc(name)}</a>`:esc(name)};
+  const src=Array.isArray(it.sources)&&it.sources.length?`Sources: ${it.sources.map(x=>link(x.name,x.url)).join(', ')}`:`Source: ${link(it.sourceName,it.sourceUrl)}`;
+  return `<article class="card">${it.archived?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">${src} · checked ${esc(it.checkedAt)}</p></article>`;
 }
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   const _b=document.getElementById('banner');
