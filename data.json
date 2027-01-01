@@ -3,7 +3,7 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-01T18:56:47.049081Z",
+    "asOf": "2027-01-01T19:26:48.403560Z",
     "sourceUpdatedAt": "2027-01-01T18:00Z",
     "currentTemp": 0,
     "currentSummary": "Clear",
