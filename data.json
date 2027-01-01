@@ -85,7 +85,17 @@
       "summary": "From today, 1 January 2027, a single ticket costs £2 at most on buses in the national scheme. The cap replaces the old £3 limit and runs until 31 December 2027. Locally, the Stagecoach 100 to Messingham, the 103 to Kirton in Lindsey and most Hornsbys routes are included.",
       "detail": "Shorter journeys may cost less. Return tickets are not included. Hornsbys announced on 30 December that a single journey will cost no more than £2 on most of its routes for the whole of 2027. Connect2 has not announced a change. The council still lists adult singles from £2.50, capped at £3, so check the price when you book. Stagecoach singles can be bought in its app or from the driver.",
       "sourceName": "Stagecoach East Midlands",
-      "sourceUrl": "https://www.stagecoachbus.com/promos-and-offers/east-midlands/local-2-pound-single-fare"
+      "sourceUrl": "https://www.stagecoachbus.com/promos-and-offers/east-midlands/local-2-pound-single-fare",
+      "sources": [
+        {
+          "name": "GOV.UK, £2 national bus fare cap",
+          "url": "https://www.gov.uk/guidance/2-national-bus-fare-cap"
+        },
+        {
+          "name": "Stagecoach East Midlands",
+          "url": "https://www.stagecoachbus.com/promos-and-offers/east-midlands/local-2-pound-single-fare"
+        }
+      ]
     },
     {
       "id": 15,
