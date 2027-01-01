@@ -8,11 +8,13 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const num=v=>{const n=Number(v);return Number.isFinite(n)?n:0};
 const safeUrl=u=>{try{const x=new URL(String(u));return x.protocol==='https:'?x.href:null}catch(e){return null}};
 const fmtDate=iso=>new Date(iso+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const todayIso=()=>new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+const isArchived=it=>!!it.archived||(!!it.deadline&&it.deadline<todayIso());
 function itemCard(it){
-  const date=it.deadline?`<p><strong>${it.archived?'Deadline was':'Date'}: ${fmtDate(it.deadline)}</strong></p>`:'';
+  const date=it.deadline?`<p><strong>${isArchived(it)?'Deadline was':'Date'}: ${fmtDate(it.deadline)}</strong></p>`:'';
   const link=(name,url)=>{const u=safeUrl(url);return u?`<a href="${esc(u)}" rel="noopener noreferrer">${esc(name)}</a>`:esc(name)};
   const src=Array.isArray(it.sources)&&it.sources.length?`Sources: ${it.sources.map(x=>link(x.name,x.url)).join(', ')}`:`Source: ${link(it.sourceName,it.sourceUrl)}`;
-  return `<article class="card">${it.archived?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">${src} · checked ${esc(it.checkedAt)}</p></article>`;
+  return `<article class="card">${isArchived(it)?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">${src} · checked ${esc(it.checkedAt)}</p></article>`;
 }
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   const _b=document.getElementById('banner');
@@ -45,7 +47,7 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
     weatherEl.innerHTML='<p>No forecast is available just now.</p>';
   }
   const news=data.items.filter(i=>i.category==='news');
-  const current=news.filter(i=>!i.archived), archive=news.filter(i=>i.archived);
+  const current=news.filter(i=>!isArchived(i)), archive=news.filter(i=>isArchived(i));
   const list=document.getElementById('news-list'); if(list){
   const tabA=document.getElementById('tab-archive');
   if(archive.length) tabA.textContent=`Archive (${archive.length})`;
@@ -60,7 +62,7 @@ fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   show('current');}
   const planning=data.items.filter(i=>i.category==='planning');
   const _pl=document.getElementById('planning-list');if(_pl)_pl.innerHTML=planning.length?planning.map(itemCard).join(''):'<p>No planning items at the moment.</p>';
-  const transport=data.items.filter(i=>i.category==='transport'&&!i.archived);
+  const transport=data.items.filter(i=>i.category==='transport'&&!isArchived(i));
   const _tl=document.getElementById('transport-list');if(_tl)_tl.innerHTML=transport.length?transport.map(itemCard).join(''):'<p>No closures affecting the parish are listed just now.</p>';
   const upcoming=current.filter(i=>i.deadline&&i.deadline>=new Date().toISOString().slice(0,10)).sort((a,b)=>a.deadline.localeCompare(b.deadline))[0];
   if(upcoming){
