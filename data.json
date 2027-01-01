@@ -1,9 +1,9 @@
 {
-  "banner": "banner-new-year-day-night.webp",
+  "banner": "banner-new-year-day.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-01T07:56:49.454202Z",
+    "asOf": "2027-01-01T08:26:50.078053Z",
     "sourceUpdatedAt": "2027-01-01T07:00Z",
     "currentTemp": 0,
     "currentSummary": "Cloudy",
@@ -32,9 +32,9 @@
         "label": "Saturday 2 January",
         "maxTemp": 3,
         "minTemp": -2,
-        "summary": "Partly cloudy",
-        "symbol": "3",
-        "rainChance": 3,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 4,
         "rainMm": 0,
         "maxWindMph": 9
       },
@@ -47,7 +47,7 @@
         "symbol": "7",
         "rainChance": 31,
         "rainMm": null,
-        "maxWindMph": 10
+        "maxWindMph": 11
       },
       {
         "date": "2027-01-04",
