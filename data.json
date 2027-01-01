@@ -3,7 +3,7 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-01T01:56:46.728431Z",
+    "asOf": "2027-01-01T02:26:49.224338Z",
     "sourceUpdatedAt": "2027-01-01T01:00Z",
     "currentTemp": 3,
     "currentSummary": "Partly cloudy",
@@ -19,13 +19,13 @@
       {
         "date": "2027-01-01",
         "label": "Friday 1 January",
-        "maxTemp": 3,
+        "maxTemp": 2,
         "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 3,
         "rainMm": 0,
-        "maxWindMph": 8
+        "maxWindMph": 7
       },
       {
         "date": "2027-01-02",
@@ -34,7 +34,7 @@
         "minTemp": -1,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 28,
+        "rainChance": 7,
         "rainMm": 0,
         "maxWindMph": 9
       },
@@ -43,9 +43,9 @@
         "label": "Sunday 3 January",
         "maxTemp": 3,
         "minTemp": -1,
-        "summary": "Light snow",
-        "symbol": "24",
-        "rainChance": 6,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 8,
         "rainMm": 0,
         "maxWindMph": 9
       },
@@ -56,7 +56,7 @@
         "minTemp": 0,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 3,
+        "rainChance": 2,
         "rainMm": 0,
         "maxWindMph": 12
       },
@@ -67,9 +67,9 @@
         "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 19,
+        "rainChance": 17,
         "rainMm": 0,
-        "maxWindMph": 13
+        "maxWindMph": 12
       }
     ]
   },
