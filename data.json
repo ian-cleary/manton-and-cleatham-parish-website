@@ -75,6 +75,19 @@
   },
   "items": [
     {
+      "id": 16,
+      "category": "news",
+      "archived": false,
+      "checkedAt": "1 January 2027",
+      "deadline": null,
+      "statusLabel": "From 1 January 2027",
+      "title": "£2 cap on single bus fares from today",
+      "summary": "From today, 1 January 2027, eligible single bus fares on participating services in England outside London are capped at £2, replacing the £3 cap. The scheme runs until 31 December 2027. Stagecoach East Midlands is taking part, and its 100 and 103 services, which serve Messingham and Kirton in Lindsey, are not on its list of excluded routes.",
+      "detail": "The cap is a maximum, not a fixed fare, and applies to single tickets only. We have not verified whether Connect2 or Hornsby services are included, so check the fare when you book or board. Stagecoach singles can be bought in its app or from the driver.",
+      "sourceName": "Stagecoach East Midlands",
+      "sourceUrl": "https://www.stagecoachbus.com/promos-and-offers/east-midlands/local-2-pound-single-fare"
+    },
+    {
       "id": 15,
       "category": "news",
       "title": "Recycling figures from the council",
