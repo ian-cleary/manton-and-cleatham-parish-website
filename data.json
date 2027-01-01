@@ -3,12 +3,12 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-01T16:56:46.645567Z",
-    "sourceUpdatedAt": "2027-01-01T16:00Z",
+    "asOf": "2027-01-01T17:26:48.857787Z",
+    "sourceUpdatedAt": "2027-01-01T17:00Z",
     "currentTemp": 0,
     "currentSummary": "Partly cloudy",
-    "currentWindMph": 7,
-    "currentWindDirection": "west",
+    "currentWindMph": 8,
+    "currentWindDirection": "north-west",
     "sunrise": "08:18",
     "sunset": "15:53",
     "daylight": "7 hours 34 minutes of daylight",
@@ -34,18 +34,18 @@
         "minTemp": -2,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 5,
+        "rainChance": 6,
         "rainMm": 0,
-        "maxWindMph": 9
+        "maxWindMph": 10
       },
       {
         "date": "2027-01-03",
         "label": "Sunday 3 January",
         "maxTemp": 3,
         "minTemp": -1,
-        "summary": "Light rain",
-        "symbol": "12",
-        "rainChance": 52,
+        "summary": "Light rain showers",
+        "symbol": "10",
+        "rainChance": 42,
         "rainMm": null,
         "maxWindMph": 12
       },
@@ -54,11 +54,11 @@
         "label": "Monday 4 January",
         "maxTemp": 3,
         "minTemp": 0,
-        "summary": "Cloudy",
-        "symbol": "7",
+        "summary": "Partly cloudy",
+        "symbol": "3",
         "rainChance": 2,
         "rainMm": 0,
-        "maxWindMph": 12
+        "maxWindMph": 11
       },
       {
         "date": "2027-01-05",
@@ -67,9 +67,9 @@
         "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 15,
+        "rainChance": 16,
         "rainMm": 0,
-        "maxWindMph": 11
+        "maxWindMph": 12
       }
     ]
   },
