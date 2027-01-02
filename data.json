@@ -1,9 +1,9 @@
 {
-  "banner": "banner-frost-night.webp",
+  "banner": "banner-frost.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T07:56:47.506959Z",
+    "asOf": "2027-01-02T08:26:49.763823Z",
     "sourceUpdatedAt": "2027-01-02T07:00Z",
     "currentTemp": -2,
     "currentSummary": "Clear",
@@ -21,10 +21,10 @@
         "date": "2027-01-02",
         "label": "Saturday 2 January",
         "maxTemp": 3,
-        "minTemp": -2,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 46,
+        "minTemp": -3,
+        "summary": "Light rain showers",
+        "symbol": "10",
+        "rainChance": 50,
         "rainMm": 0.3,
         "maxWindMph": 11
       },
@@ -33,11 +33,11 @@
         "label": "Sunday 3 January",
         "maxTemp": 3,
         "minTemp": -1,
-        "summary": "Cloudy",
-        "symbol": "7",
-        "rainChance": 32,
+        "summary": "Sleet",
+        "symbol": "18",
+        "rainChance": 50,
         "rainMm": null,
-        "maxWindMph": 12
+        "maxWindMph": 13
       },
       {
         "date": "2027-01-04",
