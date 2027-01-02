@@ -3,7 +3,7 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T11:56:46.540244Z",
+    "asOf": "2027-01-02T12:26:48.684590Z",
     "sourceUpdatedAt": "2027-01-02T11:00Z",
     "currentTemp": 3,
     "currentSummary": "Cloudy",
@@ -23,9 +23,9 @@
         "minTemp": -3,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 12,
+        "rainChance": 7,
         "rainMm": 0,
-        "maxWindMph": 13
+        "maxWindMph": 12
       },
       {
         "date": "2027-01-03",
