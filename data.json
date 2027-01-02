@@ -3,12 +3,12 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T02:26:46.438619Z",
-    "sourceUpdatedAt": "2027-01-02T01:00Z",
+    "asOf": "2027-01-02T02:56:46.627633Z",
+    "sourceUpdatedAt": "2027-01-02T02:00Z",
     "currentTemp": 0,
     "currentSummary": "Clear",
     "currentWindMph": 7,
-    "currentWindDirection": "north-west",
+    "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:54",
     "daylight": "7 hours 35 minutes of daylight",
@@ -21,22 +21,22 @@
         "date": "2027-01-02",
         "label": "Saturday 2 January",
         "maxTemp": 3,
-        "minTemp": -2,
+        "minTemp": -3,
         "summary": "Partly cloudy",
         "symbol": "3",
-        "rainChance": 32,
-        "rainMm": 0.4,
-        "maxWindMph": 11
+        "rainChance": 46,
+        "rainMm": 0.2,
+        "maxWindMph": 12
       },
       {
         "date": "2027-01-03",
         "label": "Sunday 3 January",
         "maxTemp": 3,
         "minTemp": -1,
-        "summary": "Light snow",
-        "symbol": "24",
-        "rainChance": 12,
-        "rainMm": 0,
+        "summary": "Cloudy",
+        "symbol": "7",
+        "rainChance": 49,
+        "rainMm": null,
         "maxWindMph": 11
       },
       {
@@ -44,11 +44,11 @@
         "label": "Monday 4 January",
         "maxTemp": 3,
         "minTemp": 0,
-        "summary": "Cloudy",
-        "symbol": "7",
+        "summary": "Partly cloudy",
+        "symbol": "3",
         "rainChance": 2,
         "rainMm": 0,
-        "maxWindMph": 12
+        "maxWindMph": 11
       },
       {
         "date": "2027-01-05",
@@ -57,18 +57,18 @@
         "minTemp": 5,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 13,
+        "rainChance": 14,
         "rainMm": 0,
         "maxWindMph": 11
       },
       {
         "date": "2027-01-06",
         "label": "Wednesday 6 January",
-        "maxTemp": 8,
+        "maxTemp": 9,
         "minTemp": 4,
         "summary": "Cloudy",
         "symbol": "7",
-        "rainChance": 10,
+        "rainChance": 11,
         "rainMm": 0,
         "maxWindMph": 13
       }
