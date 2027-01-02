@@ -1,19 +1,19 @@
 {
-  "banner": "banner-frost.webp",
+  "banner": "banner-snow.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T08:56:45.744483Z",
-    "sourceUpdatedAt": "2027-01-02T08:00Z",
+    "asOf": "2027-01-02T09:26:47.791439Z",
+    "sourceUpdatedAt": "2027-01-02T09:00Z",
     "currentTemp": -1,
     "currentSummary": "Sunny",
     "currentWindMph": 8,
-    "currentWindDirection": "north-west",
+    "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:54",
     "daylight": "7 hours 35 minutes of daylight",
     "farmingNotes": [
-      "A little rain is still to come today.",
+      "Snow or sleet is forecast. Take care on untreated lanes.",
       "Frost expected tonight. Watch for ice on the lanes in the morning."
     ],
     "days": [
@@ -22,10 +22,10 @@
         "label": "Saturday 2 January",
         "maxTemp": 3,
         "minTemp": -3,
-        "summary": "Light rain showers",
-        "symbol": "10",
-        "rainChance": 50,
-        "rainMm": 0.4,
+        "summary": "Light snow showers",
+        "symbol": "23",
+        "rainChance": 29,
+        "rainMm": 0.5,
         "maxWindMph": 11
       },
       {
