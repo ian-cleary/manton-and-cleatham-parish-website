@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T16:26:47.892546Z",
+    "asOf": "2027-01-02T16:56:49.051888Z",
     "sourceUpdatedAt": "2027-01-02T16:00Z",
     "currentTemp": 2,
     "currentSummary": "Clear",
-    "currentWindMph": 8,
+    "currentWindMph": 7,
     "currentWindDirection": "north-west",
     "sunrise": "08:18",
     "sunset": "15:54",
