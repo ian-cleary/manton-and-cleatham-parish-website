@@ -3,11 +3,11 @@
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T03:26:48.828097Z",
-    "sourceUpdatedAt": "2027-01-02T02:00Z",
-    "currentTemp": 0,
+    "asOf": "2027-01-02T03:56:49.016847Z",
+    "sourceUpdatedAt": "2027-01-02T03:00Z",
+    "currentTemp": -1,
     "currentSummary": "Clear",
-    "currentWindMph": 7,
+    "currentWindMph": 5,
     "currentWindDirection": "west",
     "sunrise": "08:18",
     "sunset": "15:54",
@@ -25,7 +25,7 @@
         "summary": "Light rain showers",
         "symbol": "10",
         "rainChance": 75,
-        "rainMm": 0.2,
+        "rainMm": 0.4,
         "maxWindMph": 12
       },
       {
