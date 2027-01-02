@@ -1,13 +1,13 @@
 {
-  "banner": "banner-frost.webp",
+  "banner": "banner-frost-night.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T15:26:56.653905Z",
-    "sourceUpdatedAt": "2027-01-02T14:00Z",
+    "asOf": "2027-01-02T15:56:48.661214Z",
+    "sourceUpdatedAt": "2027-01-02T15:00Z",
     "currentTemp": 3,
-    "currentSummary": "Sunny",
-    "currentWindMph": 10,
+    "currentSummary": "Clear",
+    "currentWindMph": 9,
     "currentWindDirection": "north-west",
     "sunrise": "08:18",
     "sunset": "15:54",
