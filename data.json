@@ -1,19 +1,18 @@
 {
-  "banner": "banner-snow.webp",
+  "banner": "banner-frost.webp",
   "season": "winter",
   "weather": {
     "source": "Met Office",
-    "asOf": "2027-01-02T11:26:47.736418Z",
-    "sourceUpdatedAt": "2027-01-02T10:00Z",
-    "currentTemp": 1,
-    "currentSummary": "Light snow showers",
-    "currentWindMph": 10,
+    "asOf": "2027-01-02T11:56:46.540244Z",
+    "sourceUpdatedAt": "2027-01-02T11:00Z",
+    "currentTemp": 3,
+    "currentSummary": "Cloudy",
+    "currentWindMph": 13,
     "currentWindDirection": "north-west",
     "sunrise": "08:18",
     "sunset": "15:54",
     "daylight": "7 hours 35 minutes of daylight",
     "farmingNotes": [
-      "Snow or sleet is forecast. Take care on untreated lanes.",
       "Frost expected tonight. Watch for ice on the lanes in the morning."
     ],
     "days": [
@@ -25,7 +24,7 @@
         "summary": "Cloudy",
         "symbol": "7",
         "rainChance": 12,
-        "rainMm": 0.4,
+        "rainMm": 0,
         "maxWindMph": 13
       },
       {
