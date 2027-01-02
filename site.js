@@ -14,7 +14,7 @@ function itemCard(it){
   const date=it.deadline?`<p><strong>${isArchived(it)?'Deadline was':'Date'}: ${fmtDate(it.deadline)}</strong></p>`:'';
   const link=(name,url)=>{const u=safeUrl(url);return u?`<a href="${esc(u)}" rel="noopener noreferrer">${esc(name)}</a>`:esc(name)};
   const src=Array.isArray(it.sources)&&it.sources.length?`Sources: ${it.sources.map(x=>link(x.name,x.url)).join(', ')}`:`Source: ${link(it.sourceName,it.sourceUrl)}`;
-  return `<article class="card">${isArchived(it)?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">${src} · checked ${esc(it.checkedAt)}</p></article>`;
+  return `<article class="card" id="item-${esc(it.id)}">${isArchived(it)?'<span class="pill archived">Archived</span> ':''}<span class="pill">${esc(it.statusLabel)}</span><h3>${esc(it.title)}</h3>${date}<p>${esc(it.summary)}</p><p>${esc(it.detail)}</p><p class="source">${src} · checked ${esc(it.checkedAt)}</p></article>`;
 }
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
   const _b=document.getElementById('banner');
