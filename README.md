@@ -35,3 +35,8 @@ about.html lists Manton-coded routes from North Lincolnshire Council open data v
 About has sub-tabs Parish facts / Footpaths / Walks. Help (useful-numbers.html) has sub-tabs Numbers / Report a problem / Bin collections. Hash links work, e.g. about.html#footpaths, useful-numbers.html#bins.
 Walks are in about.html#walks; walks.html redirects there. walks/*.gpx and walks/*.geojson are generated from council PRoW geometry plus OpenStreetMap road sections.
 data.json "bins" holds next Manton village and parts-of-Cleatham collections for Today and Help. Rounds differ by address; weekly job refreshes bins from North Lincolnshire Council lookup, especially Christmas and bank holidays. Never publish addresses or UPRNs.
+
+## News feed
+feed.xml is RSS generated from data.json items by make_feed.py. After editing
+items in data.json, run `python3 make_feed.py` and sync data.json and feed.xml
+together. Weather/banner-only updates do not need a feed rebuild.
